@@ -1,5 +1,8 @@
 # TechNova Solutions — HR Policy Assistant
 
+[![Live App on Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://hr-policy-assistant-prathamesh.streamlit.app/)
+**Live Demo:** https://hr-policy-assistant-prathamesh.streamlit.app/
+
 ![TechNova HR Policy Assistant Banner](assets/TechNova%20HR%20Policy%20Assistant%20Infographic.png)
 
 ---
