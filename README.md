@@ -1,6 +1,6 @@
 # TechNova Solutions — HR Policy Assistant
 
-![HR Policy Assistant Banner](assets/banner.png)
+![TechNova HR Policy Assistant Banner](assets/TechNova%20HR%20Policy%20Assistant%20Infographic.png)
 
 ---
 
@@ -473,8 +473,7 @@ HR-Policy-Assistant/
 │   └── evaluation_report.md       ← Formatted comparison table
 │
 ├── assets/                        ← Project showcase banner
-│   ├── banner.png                 ← 1920x1080 hero banner image
-│   └── banner.html                ← Editable HTML/CSS/SVG banner source
+│   └── TechNova HR Policy Assistant Infographic.png
 │
 ├── app.py                         ← Streamlit web app (chat UI + mode toggle + samples)
 ├── requirements.txt               ← All Python packages with version numbers
