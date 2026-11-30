@@ -1,0 +1,29 @@
+# Virtual Environment
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Vector Database
+faiss_index/
+chroma_db/
+*.faiss
+
+# Logs
+*.log
+
+# Streamlit Secrets
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
