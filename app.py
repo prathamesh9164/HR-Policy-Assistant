@@ -48,14 +48,14 @@ def get_groq_config():
 
 
 @st.cache_resource(show_spinner="Loading HR policy database and retrievers...")
-def load_retrievers():
+def load_retrievers(decompose=False):
     """Build ChromaDB if needed and cache both Basic and Hybrid retrievers."""
     if not VECTOR_STORE_PATH.exists():
         build_vector_store()
 
     vector_store = load_vector_store()
     basic_retriever = vector_store.as_retriever(search_kwargs={"k": 3})
-    hybrid_retriever = get_hybrid_retriever(k=3)
+    hybrid_retriever = get_hybrid_retriever(k=3, decompose=decompose)
     return basic_retriever, hybrid_retriever
 
 
@@ -139,6 +139,13 @@ with st.sidebar:
         index=0,
         help="Switch between Basic RAG and Hybrid RAG to compare retrieval and speed.",
     )
+    use_decomposition = False
+    if rag_mode.startswith("Hybrid"):
+        use_decomposition = st.checkbox(
+            "Enable Compound-Query Decomposition",
+            value=False,
+            help="Optional multi-clause decomposition for compound questions (pending full 13-question LLM validation).",
+        )
 
     if st.button("Clear Chat", use_container_width=True):
         st.session_state.messages = []
@@ -191,7 +198,7 @@ if user_question:
             with st.chat_message("assistant"):
                 with st.spinner(f"Searching policies with {rag_mode}..."):
                     start_time = time.perf_counter()
-                    basic_retriever, hybrid_retriever = load_retrievers()
+                    basic_retriever, hybrid_retriever = load_retrievers(decompose=use_decomposition)
                     active_retriever = (
                         hybrid_retriever
                         if rag_mode.startswith("Hybrid")

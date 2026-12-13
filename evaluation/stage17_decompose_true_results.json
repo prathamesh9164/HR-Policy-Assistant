@@ -1,0 +1,1565 @@
+{
+  "metadata": {
+    "evaluated_at_utc": "2026-12-07T16:59:23.719014+00:00",
+    "dataset_path": "test_dataset.json",
+    "dataset_size": 13,
+    "top_k": 3,
+    "active_systems": [
+      "hybrid"
+    ],
+    "hybrid_decompose": true,
+    "resume_mode": true,
+    "resumed_skipped_items": 0,
+    "stopped_early_due_to_quota": true,
+    "stopped_at_question_id": 1,
+    "quota_stop_reason": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kr63vk86evsawttk6h67qg09` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199858, Requested 1035. Please try again in 6m25.776s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+    "llm_model": "openai/gpt-oss-20b",
+    "judge_model": "openai/gpt-oss-20b",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "warmup_performed": true,
+    "judge_init_error": null
+  },
+  "summary": {
+    "basic": {
+      "total_questions": 13,
+      "answerable_questions": 12,
+      "successful_runs": 0,
+      "source_hits": 0,
+      "total_duplicate_chunks": 0,
+      "generation_status_counts": {
+        "ok": 0,
+        "rate_limited": 0,
+        "failed": 0,
+        "not_run": 13
+      },
+      "judge_status_counts": {
+        "ok": 0,
+        "partial": 0,
+        "rate_limited": 0,
+        "failed": 0,
+        "unjudged": 13
+      },
+      "unjudged_with_answer_count": 0,
+      "total_generation_retries": 0,
+      "total_judge_retries": 0,
+      "total_retries": 0,
+      "metrics": {
+        "source_precision_at_k": {
+          "mean": null,
+          "median": null,
+          "valid_count": 0,
+          "missing_count": 13
+        },
+        "source_recall_at_k": {
+          "mean": null,
+          "median": null,
+          "valid_count": 0,
+          "missing_count": 13
+        },
+        "section_precision_at_k": {
+          "mean": null,
+          "median": null,
+          "valid_count": 0,
+          "missing_count": 13
+        },
+        "section_recall_at_k": {
+          "mean": null,
+          "median": null,
+          "valid_count": 0,
+          "missing_count": 13
+        },
+        "factual_correctness": {
+          "mean": null,
+          "median": null,
+          "valid_count": 0,
+          "missing_count": 13
+        },
+        "answer_semantic_similarity": {
+          "mean": null,
+          "median": null,
+          "valid_count": 0,
+          "missing_count": 13
+        },
+        "faithfulness": {
+          "mean": null,
+          "median": null,
+          "valid_count": 0,
+          "missing_count": 13
+        },
+        "context_relevance": {
+          "mean": null,
+          "median": null,
+          "valid_count": 0,
+          "missing_count": 13
+        },
+        "context_precision_at_k": {
+          "mean": null,
+          "median": null,
+          "valid_count": 0,
+          "missing_count": 13
+        },
+        "context_embedding_similarity": {
+          "mean": null,
+          "median": null,
+          "valid_count": 0,
+          "missing_count": 13
+        },
+        "retrieval_latency_sec": {
+          "mean": null,
+          "median": null,
+          "valid_count": 0,
+          "missing_count": 13
+        },
+        "generation_latency_sec": {
+          "mean": null,
+          "median": null,
+          "valid_count": 0,
+          "missing_count": 13
+        },
+        "total_latency_sec": {
+          "mean": null,
+          "median": null,
+          "valid_count": 0,
+          "missing_count": 13
+        }
+      }
+    },
+    "hybrid": {
+      "total_questions": 13,
+      "answerable_questions": 12,
+      "successful_runs": 1,
+      "source_hits": 1,
+      "total_duplicate_chunks": 0,
+      "generation_status_counts": {
+        "ok": 1,
+        "rate_limited": 0,
+        "failed": 0,
+        "not_run": 12
+      },
+      "judge_status_counts": {
+        "ok": 0,
+        "partial": 0,
+        "rate_limited": 1,
+        "failed": 0,
+        "unjudged": 12
+      },
+      "unjudged_with_answer_count": 1,
+      "total_generation_retries": 0,
+      "total_judge_retries": 0,
+      "total_retries": 0,
+      "metrics": {
+        "source_precision_at_k": {
+          "mean": 0.6667,
+          "median": 0.6667,
+          "valid_count": 1,
+          "missing_count": 12
+        },
+        "source_recall_at_k": {
+          "mean": 1.0,
+          "median": 1.0,
+          "valid_count": 1,
+          "missing_count": 12
+        },
+        "section_precision_at_k": {
+          "mean": 0.3333,
+          "median": 0.3333,
+          "valid_count": 1,
+          "missing_count": 12
+        },
+        "section_recall_at_k": {
+          "mean": 1.0,
+          "median": 1.0,
+          "valid_count": 1,
+          "missing_count": 12
+        },
+        "factual_correctness": {
+          "mean": null,
+          "median": null,
+          "valid_count": 0,
+          "missing_count": 13
+        },
+        "answer_semantic_similarity": {
+          "mean": 0.8836,
+          "median": 0.8836,
+          "valid_count": 1,
+          "missing_count": 12
+        },
+        "faithfulness": {
+          "mean": null,
+          "median": null,
+          "valid_count": 0,
+          "missing_count": 13
+        },
+        "context_relevance": {
+          "mean": null,
+          "median": null,
+          "valid_count": 0,
+          "missing_count": 13
+        },
+        "context_precision_at_k": {
+          "mean": null,
+          "median": null,
+          "valid_count": 0,
+          "missing_count": 13
+        },
+        "context_embedding_similarity": {
+          "mean": 0.4259,
+          "median": 0.4259,
+          "valid_count": 1,
+          "missing_count": 12
+        },
+        "retrieval_latency_sec": {
+          "mean": 0.0108,
+          "median": 0.0108,
+          "valid_count": 1,
+          "missing_count": 12
+        },
+        "generation_latency_sec": {
+          "mean": 0.9336,
+          "median": 0.9336,
+          "valid_count": 1,
+          "missing_count": 12
+        },
+        "total_latency_sec": {
+          "mean": 0.9444,
+          "median": 0.9444,
+          "valid_count": 1,
+          "missing_count": 12
+        }
+      }
+    }
+  },
+  "results": [
+    {
+      "id": 1,
+      "category": "Leave Policy",
+      "answerable": true,
+      "question": "How many casual leave days can an employee take annually?",
+      "reference_answer": "Eligible employees receive 12 casual leave days per calendar year.",
+      "relevant_sources": [
+        "Leave_Policy.txt"
+      ],
+      "relevant_sections": [
+        "1. CASUAL LEAVE"
+      ],
+      "expected_source": "Leave_Policy.txt",
+      "expected_fact": "Eligible employees receive 12 casual leave days per calendar year.",
+      "basic": {
+        "question_id": 1,
+        "evaluated_at_utc": null,
+        "llm_model": "openai/gpt-oss-20b",
+        "judge_model": "openai/gpt-oss-20b",
+        "configuration": {
+          "system": "basic",
+          "top_k": 3,
+          "decompose": false
+        },
+        "status": "not_run",
+        "generation_status": "not_run",
+        "judge_status": "unjudged",
+        "error": null,
+        "answer": null,
+        "sources": [],
+        "unique_sources": [],
+        "duplicate_chunks": 0,
+        "source_hit": null,
+        "contexts": [],
+        "metrics": {
+          "source_precision_at_k": null,
+          "source_recall_at_k": null,
+          "section_precision_at_k": null,
+          "section_recall_at_k": null,
+          "factual_correctness": null,
+          "answer_semantic_similarity": null,
+          "faithfulness": null,
+          "context_relevance": null,
+          "context_precision_at_k": null,
+          "context_embedding_similarity": null,
+          "retrieval_latency_sec": null,
+          "generation_latency_sec": null,
+          "total_latency_sec": null
+        },
+        "judge_details": null,
+        "judge_error": null,
+        "generation_attempts": 0,
+        "generation_retry_count": 0,
+        "judge_retry_count": 0,
+        "total_retry_count": 0,
+        "quota_exhausted": false
+      },
+      "hybrid": {
+        "question_id": 1,
+        "evaluated_at_utc": "2026-12-07T16:59:23.715505+00:00",
+        "llm_model": "openai/gpt-oss-20b",
+        "judge_model": "openai/gpt-oss-20b",
+        "configuration": {
+          "system": "hybrid",
+          "top_k": 3,
+          "decompose": true
+        },
+        "status": "ok",
+        "generation_status": "ok",
+        "judge_status": "rate_limited",
+        "error": null,
+        "answer": "An employee is entitled to **12 casual leave days per calendar year**.",
+        "sources": [
+          "Leave_Policy.txt",
+          "Leave_Policy.txt",
+          "Employee_Benefits.txt"
+        ],
+        "unique_sources": [
+          "Leave_Policy.txt",
+          "Leave_Policy.txt",
+          "Employee_Benefits.txt"
+        ],
+        "duplicate_chunks": 0,
+        "source_hit": true,
+        "contexts": [
+          "TECHNOVA SOLUTIONS\nLEAVE POLICY\n\n1. CASUAL LEAVE\n\nEligible employees receive 12 casual leave days per calendar year.\nCasual leave is intended for personal and urgent requirements.\nEmployees should submit leave requests through the HR system\nand obtain manager approval.",
+          "3. EARNED LEAVE\n\nEligible employees receive 15 earned leave days per calendar year.\nEarned leave should generally be requested in advance.\nApproval depends on workload and manager availability.",
+          "4. EMPLOYEE ASSISTANCE PROGRAM\n\nThe organization provides an Employee Assistance\nProgram to eligible employees.\n\nEmployees can contact HR for program details."
+        ],
+        "metrics": {
+          "source_precision_at_k": 0.6667,
+          "source_recall_at_k": 1.0,
+          "section_precision_at_k": 0.3333,
+          "section_recall_at_k": 1.0,
+          "factual_correctness": null,
+          "answer_semantic_similarity": 0.8836,
+          "faithfulness": null,
+          "context_relevance": null,
+          "context_precision_at_k": null,
+          "context_embedding_similarity": 0.4259,
+          "retrieval_latency_sec": 0.0108,
+          "generation_latency_sec": 0.9336,
+          "total_latency_sec": 0.9444
+        },
+        "judge_details": null,
+        "judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kr63vk86evsawttk6h67qg09` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199858, Requested 1035. Please try again in 6m25.776s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+        "generation_attempts": 1,
+        "generation_retry_count": 0,
+        "judge_retry_count": 0,
+        "total_retry_count": 0,
+        "quota_exhausted": true
+      }
+    },
+    {
+      "id": 2,
+      "category": "Attendance Policy",
+      "answerable": true,
+      "question": "What is the grace period for late arrival and after what time is an employee marked late?",
+      "reference_answer": "The organization provides a 15-minute grace period, and employees arriving after 9:15 AM are considered late.",
+      "relevant_sources": [
+        "Attendance_Policy.txt"
+      ],
+      "relevant_sections": [
+        "2. GRACE PERIOD"
+      ],
+      "expected_source": "Attendance_Policy.txt",
+      "expected_fact": "The organization provides a 15-minute grace period, and employees arriving after 9:15 AM are considered late.",
+      "basic": {
+        "question_id": 2,
+        "evaluated_at_utc": null,
+        "llm_model": "openai/gpt-oss-20b",
+        "judge_model": "openai/gpt-oss-20b",
+        "configuration": {
+          "system": "basic",
+          "top_k": 3,
+          "decompose": false
+        },
+        "status": "not_run",
+        "generation_status": "not_run",
+        "judge_status": "unjudged",
+        "error": null,
+        "answer": null,
+        "sources": [],
+        "unique_sources": [],
+        "duplicate_chunks": 0,
+        "source_hit": null,
+        "contexts": [],
+        "metrics": {
+          "source_precision_at_k": null,
+          "source_recall_at_k": null,
+          "section_precision_at_k": null,
+          "section_recall_at_k": null,
+          "factual_correctness": null,
+          "answer_semantic_similarity": null,
+          "faithfulness": null,
+          "context_relevance": null,
+          "context_precision_at_k": null,
+          "context_embedding_similarity": null,
+          "retrieval_latency_sec": null,
+          "generation_latency_sec": null,
+          "total_latency_sec": null
+        },
+        "judge_details": null,
+        "judge_error": null,
+        "generation_attempts": 0,
+        "generation_retry_count": 0,
+        "judge_retry_count": 0,
+        "total_retry_count": 0,
+        "quota_exhausted": false
+      },
+      "hybrid": {
+        "question_id": 2,
+        "evaluated_at_utc": null,
+        "llm_model": "openai/gpt-oss-20b",
+        "judge_model": "openai/gpt-oss-20b",
+        "configuration": {
+          "system": "hybrid",
+          "top_k": 3,
+          "decompose": true
+        },
+        "status": "not_run",
+        "generation_status": "not_run",
+        "judge_status": "unjudged",
+        "error": null,
+        "answer": null,
+        "sources": [],
+        "unique_sources": [],
+        "duplicate_chunks": 0,
+        "source_hit": null,
+        "contexts": [],
+        "metrics": {
+          "source_precision_at_k": null,
+          "source_recall_at_k": null,
+          "section_precision_at_k": null,
+          "section_recall_at_k": null,
+          "factual_correctness": null,
+          "answer_semantic_similarity": null,
+          "faithfulness": null,
+          "context_relevance": null,
+          "context_precision_at_k": null,
+          "context_embedding_similarity": null,
+          "retrieval_latency_sec": null,
+          "generation_latency_sec": null,
+          "total_latency_sec": null
+        },
+        "judge_details": null,
+        "judge_error": null,
+        "generation_attempts": 0,
+        "generation_retry_count": 0,
+        "judge_retry_count": 0,
+        "total_retry_count": 0,
+        "quota_exhausted": false
+      }
+    },
+    {
+      "id": 3,
+      "category": "Attendance Policy",
+      "answerable": true,
+      "question": "When is an absence classified as a half-day absence?",
+      "reference_answer": "An absence exceeding four working hours may be classified as a half-day absence, subject to manager and HR review.",
+      "relevant_sources": [
+        "Attendance_Policy.txt"
+      ],
+      "relevant_sections": [
+        "4. HALF-DAY ABSENCE"
+      ],
+      "expected_source": "Attendance_Policy.txt",
+      "expected_fact": "An absence exceeding four working hours may be classified as a half-day absence, subject to manager and HR review.",
+      "basic": {
+        "question_id": 3,
+        "evaluated_at_utc": null,
+        "llm_model": "openai/gpt-oss-20b",
+        "judge_model": "openai/gpt-oss-20b",
+        "configuration": {
+          "system": "basic",
+          "top_k": 3,
+          "decompose": false
+        },
+        "status": "not_run",
+        "generation_status": "not_run",
+        "judge_status": "unjudged",
+        "error": null,
+        "answer": null,
+        "sources": [],
+        "unique_sources": [],
+        "duplicate_chunks": 0,
+        "source_hit": null,
+        "contexts": [],
+        "metrics": {
+          "source_precision_at_k": null,
+          "source_recall_at_k": null,
+          "section_precision_at_k": null,
+          "section_recall_at_k": null,
+          "factual_correctness": null,
+          "answer_semantic_similarity": null,
+          "faithfulness": null,
+          "context_relevance": null,
+          "context_precision_at_k": null,
+          "context_embedding_similarity": null,
+          "retrieval_latency_sec": null,
+          "generation_latency_sec": null,
+          "total_latency_sec": null
+        },
+        "judge_details": null,
+        "judge_error": null,
+        "generation_attempts": 0,
+        "generation_retry_count": 0,
+        "judge_retry_count": 0,
+        "total_retry_count": 0,
+        "quota_exhausted": false
+      },
+      "hybrid": {
+        "question_id": 3,
+        "evaluated_at_utc": null,
+        "llm_model": "openai/gpt-oss-20b",
+        "judge_model": "openai/gpt-oss-20b",
+        "configuration": {
+          "system": "hybrid",
+          "top_k": 3,
+          "decompose": true
+        },
+        "status": "not_run",
+        "generation_status": "not_run",
+        "judge_status": "unjudged",
+        "error": null,
+        "answer": null,
+        "sources": [],
+        "unique_sources": [],
+        "duplicate_chunks": 0,
+        "source_hit": null,
+        "contexts": [],
+        "metrics": {
+          "source_precision_at_k": null,
+          "source_recall_at_k": null,
+          "section_precision_at_k": null,
+          "section_recall_at_k": null,
+          "factual_correctness": null,
+          "answer_semantic_similarity": null,
+          "faithfulness": null,
+          "context_relevance": null,
+          "context_precision_at_k": null,
+          "context_embedding_similarity": null,
+          "retrieval_latency_sec": null,
+          "generation_latency_sec": null,
+          "total_latency_sec": null
+        },
+        "judge_details": null,
+        "judge_error": null,
+        "generation_attempts": 0,
+        "generation_retry_count": 0,
+        "judge_retry_count": 0,
+        "total_retry_count": 0,
+        "quota_exhausted": false
+      }
+    },
+    {
+      "id": 4,
+      "category": "Employee Benefits",
+      "answerable": true,
+      "question": "What is the group health insurance coverage amount for eligible employees?",
+      "reference_answer": "Eligible employees receive group health insurance coverage of up to INR 5,00,000, subject to the terms, conditions, and exclusions of the insurance policy.",
+      "relevant_sources": [
+        "Employee_Benefits.txt"
+      ],
+      "relevant_sections": [
+        "1. GROUP HEALTH INSURANCE"
+      ],
+      "expected_source": "Employee_Benefits.txt",
+      "expected_fact": "Eligible employees receive group health insurance coverage of up to INR 5,00,000, subject to the terms, conditions, and exclusions of the insurance policy.",
+      "basic": {
+        "question_id": 4,
+        "evaluated_at_utc": null,
+        "llm_model": "openai/gpt-oss-20b",
+        "judge_model": "openai/gpt-oss-20b",
+        "configuration": {
+          "system": "basic",
+          "top_k": 3,
+          "decompose": false
+        },
+        "status": "not_run",
+        "generation_status": "not_run",
+        "judge_status": "unjudged",
+        "error": null,
+        "answer": null,
+        "sources": [],
+        "unique_sources": [],
+        "duplicate_chunks": 0,
+        "source_hit": null,
+        "contexts": [],
+        "metrics": {
+          "source_precision_at_k": null,
+          "source_recall_at_k": null,
+          "section_precision_at_k": null,
+          "section_recall_at_k": null,
+          "factual_correctness": null,
+          "answer_semantic_similarity": null,
+          "faithfulness": null,
+          "context_relevance": null,
+          "context_precision_at_k": null,
+          "context_embedding_similarity": null,
+          "retrieval_latency_sec": null,
+          "generation_latency_sec": null,
+          "total_latency_sec": null
+        },
+        "judge_details": null,
+        "judge_error": null,
+        "generation_attempts": 0,
+        "generation_retry_count": 0,
+        "judge_retry_count": 0,
+        "total_retry_count": 0,
+        "quota_exhausted": false
+      },
+      "hybrid": {
+        "question_id": 4,
+        "evaluated_at_utc": null,
+        "llm_model": "openai/gpt-oss-20b",
+        "judge_model": "openai/gpt-oss-20b",
+        "configuration": {
+          "system": "hybrid",
+          "top_k": 3,
+          "decompose": true
+        },
+        "status": "not_run",
+        "generation_status": "not_run",
+        "judge_status": "unjudged",
+        "error": null,
+        "answer": null,
+        "sources": [],
+        "unique_sources": [],
+        "duplicate_chunks": 0,
+        "source_hit": null,
+        "contexts": [],
+        "metrics": {
+          "source_precision_at_k": null,
+          "source_recall_at_k": null,
+          "section_precision_at_k": null,
+          "section_recall_at_k": null,
+          "factual_correctness": null,
+          "answer_semantic_similarity": null,
+          "faithfulness": null,
+          "context_relevance": null,
+          "context_precision_at_k": null,
+          "context_embedding_similarity": null,
+          "retrieval_latency_sec": null,
+          "generation_latency_sec": null,
+          "total_latency_sec": null
+        },
+        "judge_details": null,
+        "judge_error": null,
+        "generation_attempts": 0,
+        "generation_retry_count": 0,
+        "judge_retry_count": 0,
+        "total_retry_count": 0,
+        "quota_exhausted": false
+      }
+    },
+    {
+      "id": 5,
+      "category": "Employee Benefits",
+      "answerable": true,
+      "question": "How much can employees claim for monthly internet reimbursement under the hybrid arrangement, and what must claims include?",
+      "reference_answer": "Eligible employees working under an approved hybrid arrangement can claim internet expenses of up to INR 1,000 per month, and claims must include valid supporting bills.",
+      "relevant_sources": [
+        "Employee_Benefits.txt"
+      ],
+      "relevant_sections": [
+        "2. INTERNET REIMBURSEMENT"
+      ],
+      "expected_source": "Employee_Benefits.txt",
+      "expected_fact": "Eligible employees working under an approved hybrid arrangement can claim internet expenses of up to INR 1,000 per month, and claims must include valid supporting bills.",
+      "basic": {
+        "question_id": 5,
+        "evaluated_at_utc": null,
+        "llm_model": "openai/gpt-oss-20b",
+        "judge_model": "openai/gpt-oss-20b",
+        "configuration": {
+          "system": "basic",
+          "top_k": 3,
+          "decompose": false
+        },
+        "status": "not_run",
+        "generation_status": "not_run",
+        "judge_status": "unjudged",
+        "error": null,
+        "answer": null,
+        "sources": [],
+        "unique_sources": [],
+        "duplicate_chunks": 0,
+        "source_hit": null,
+        "contexts": [],
+        "metrics": {
+          "source_precision_at_k": null,
+          "source_recall_at_k": null,
+          "section_precision_at_k": null,
+          "section_recall_at_k": null,
+          "factual_correctness": null,
+          "answer_semantic_similarity": null,
+          "faithfulness": null,
+          "context_relevance": null,
+          "context_precision_at_k": null,
+          "context_embedding_similarity": null,
+          "retrieval_latency_sec": null,
+          "generation_latency_sec": null,
+          "total_latency_sec": null
+        },
+        "judge_details": null,
+        "judge_error": null,
+        "generation_attempts": 0,
+        "generation_retry_count": 0,
+        "judge_retry_count": 0,
+        "total_retry_count": 0,
+        "quota_exhausted": false
+      },
+      "hybrid": {
+        "question_id": 5,
+        "evaluated_at_utc": null,
+        "llm_model": "openai/gpt-oss-20b",
+        "judge_model": "openai/gpt-oss-20b",
+        "configuration": {
+          "system": "hybrid",
+          "top_k": 3,
+          "decompose": true
+        },
+        "status": "not_run",
+        "generation_status": "not_run",
+        "judge_status": "unjudged",
+        "error": null,
+        "answer": null,
+        "sources": [],
+        "unique_sources": [],
+        "duplicate_chunks": 0,
+        "source_hit": null,
+        "contexts": [],
+        "metrics": {
+          "source_precision_at_k": null,
+          "source_recall_at_k": null,
+          "section_precision_at_k": null,
+          "section_recall_at_k": null,
+          "factual_correctness": null,
+          "answer_semantic_similarity": null,
+          "faithfulness": null,
+          "context_relevance": null,
+          "context_precision_at_k": null,
+          "context_embedding_similarity": null,
+          "retrieval_latency_sec": null,
+          "generation_latency_sec": null,
+          "total_latency_sec": null
+        },
+        "judge_details": null,
+        "judge_error": null,
+        "generation_attempts": 0,
+        "generation_retry_count": 0,
+        "judge_retry_count": 0,
+        "total_retry_count": 0,
+        "quota_exhausted": false
+      }
+    },
+    {
+      "id": 6,
+      "category": "Employee Benefits",
+      "answerable": true,
+      "question": "What is the annual learning and certification allowance?",
+      "reference_answer": "Eligible employees can receive an annual learning and certification allowance of INR 10,000 for training or certification relevant to their professional development, subject to approval.",
+      "relevant_sources": [
+        "Employee_Benefits.txt"
+      ],
+      "relevant_sections": [
+        "3. LEARNING AND CERTIFICATION"
+      ],
+      "expected_source": "Employee_Benefits.txt",
+      "expected_fact": "Eligible employees can receive an annual learning and certification allowance of INR 10,000 for training or certification relevant to their professional development, subject to approval.",
+      "basic": {
+        "question_id": 6,
+        "evaluated_at_utc": null,
+        "llm_model": "openai/gpt-oss-20b",
+        "judge_model": "openai/gpt-oss-20b",
+        "configuration": {
+          "system": "basic",
+          "top_k": 3,
+          "decompose": false
+        },
+        "status": "not_run",
+        "generation_status": "not_run",
+        "judge_status": "unjudged",
+        "error": null,
+        "answer": null,
+        "sources": [],
+        "unique_sources": [],
+        "duplicate_chunks": 0,
+        "source_hit": null,
+        "contexts": [],
+        "metrics": {
+          "source_precision_at_k": null,
+          "source_recall_at_k": null,
+          "section_precision_at_k": null,
+          "section_recall_at_k": null,
+          "factual_correctness": null,
+          "answer_semantic_similarity": null,
+          "faithfulness": null,
+          "context_relevance": null,
+          "context_precision_at_k": null,
+          "context_embedding_similarity": null,
+          "retrieval_latency_sec": null,
+          "generation_latency_sec": null,
+          "total_latency_sec": null
+        },
+        "judge_details": null,
+        "judge_error": null,
+        "generation_attempts": 0,
+        "generation_retry_count": 0,
+        "judge_retry_count": 0,
+        "total_retry_count": 0,
+        "quota_exhausted": false
+      },
+      "hybrid": {
+        "question_id": 6,
+        "evaluated_at_utc": null,
+        "llm_model": "openai/gpt-oss-20b",
+        "judge_model": "openai/gpt-oss-20b",
+        "configuration": {
+          "system": "hybrid",
+          "top_k": 3,
+          "decompose": true
+        },
+        "status": "not_run",
+        "generation_status": "not_run",
+        "judge_status": "unjudged",
+        "error": null,
+        "answer": null,
+        "sources": [],
+        "unique_sources": [],
+        "duplicate_chunks": 0,
+        "source_hit": null,
+        "contexts": [],
+        "metrics": {
+          "source_precision_at_k": null,
+          "source_recall_at_k": null,
+          "section_precision_at_k": null,
+          "section_recall_at_k": null,
+          "factual_correctness": null,
+          "answer_semantic_similarity": null,
+          "faithfulness": null,
+          "context_relevance": null,
+          "context_precision_at_k": null,
+          "context_embedding_similarity": null,
+          "retrieval_latency_sec": null,
+          "generation_latency_sec": null,
+          "total_latency_sec": null
+        },
+        "judge_details": null,
+        "judge_error": null,
+        "generation_attempts": 0,
+        "generation_retry_count": 0,
+        "judge_retry_count": 0,
+        "total_retry_count": 0,
+        "quota_exhausted": false
+      }
+    },
+    {
+      "id": 7,
+      "category": "Leave Policy",
+      "answerable": true,
+      "question": "How many weeks of maternity leave are eligible employees entitled to?",
+      "reference_answer": "Eligible employees are entitled to 26 weeks of maternity leave, subject to applicable eligibility requirements and governing employment regulations.",
+      "relevant_sources": [
+        "Leave_Policy.txt"
+      ],
+      "relevant_sections": [
+        "4. MATERNITY LEAVE"
+      ],
+      "expected_source": "Leave_Policy.txt",
+      "expected_fact": "Eligible employees are entitled to 26 weeks of maternity leave, subject to applicable eligibility requirements and governing employment regulations.",
+      "basic": {
+        "question_id": 7,
+        "evaluated_at_utc": null,
+        "llm_model": "openai/gpt-oss-20b",
+        "judge_model": "openai/gpt-oss-20b",
+        "configuration": {
+          "system": "basic",
+          "top_k": 3,
+          "decompose": false
+        },
+        "status": "not_run",
+        "generation_status": "not_run",
+        "judge_status": "unjudged",
+        "error": null,
+        "answer": null,
+        "sources": [],
+        "unique_sources": [],
+        "duplicate_chunks": 0,
+        "source_hit": null,
+        "contexts": [],
+        "metrics": {
+          "source_precision_at_k": null,
+          "source_recall_at_k": null,
+          "section_precision_at_k": null,
+          "section_recall_at_k": null,
+          "factual_correctness": null,
+          "answer_semantic_similarity": null,
+          "faithfulness": null,
+          "context_relevance": null,
+          "context_precision_at_k": null,
+          "context_embedding_similarity": null,
+          "retrieval_latency_sec": null,
+          "generation_latency_sec": null,
+          "total_latency_sec": null
+        },
+        "judge_details": null,
+        "judge_error": null,
+        "generation_attempts": 0,
+        "generation_retry_count": 0,
+        "judge_retry_count": 0,
+        "total_retry_count": 0,
+        "quota_exhausted": false
+      },
+      "hybrid": {
+        "question_id": 7,
+        "evaluated_at_utc": null,
+        "llm_model": "openai/gpt-oss-20b",
+        "judge_model": "openai/gpt-oss-20b",
+        "configuration": {
+          "system": "hybrid",
+          "top_k": 3,
+          "decompose": true
+        },
+        "status": "not_run",
+        "generation_status": "not_run",
+        "judge_status": "unjudged",
+        "error": null,
+        "answer": null,
+        "sources": [],
+        "unique_sources": [],
+        "duplicate_chunks": 0,
+        "source_hit": null,
+        "contexts": [],
+        "metrics": {
+          "source_precision_at_k": null,
+          "source_recall_at_k": null,
+          "section_precision_at_k": null,
+          "section_recall_at_k": null,
+          "factual_correctness": null,
+          "answer_semantic_similarity": null,
+          "faithfulness": null,
+          "context_relevance": null,
+          "context_precision_at_k": null,
+          "context_embedding_similarity": null,
+          "retrieval_latency_sec": null,
+          "generation_latency_sec": null,
+          "total_latency_sec": null
+        },
+        "judge_details": null,
+        "judge_error": null,
+        "generation_attempts": 0,
+        "generation_retry_count": 0,
+        "judge_retry_count": 0,
+        "total_retry_count": 0,
+        "quota_exhausted": false
+      }
+    },
+    {
+      "id": 8,
+      "category": "Hybrid Work",
+      "answerable": true,
+      "question": "What is the standard hybrid working schedule for office and remote days?",
+      "reference_answer": "TechNova's standard hybrid working arrangement consists of three office working days and two remote working days per week.",
+      "relevant_sources": [
+        "Work_From_Home_Policy.txt",
+        "Employee_Handbook.txt"
+      ],
+      "relevant_sections": [
+        "1. HYBRID WORKING ARRANGEMENT",
+        "5. WORKING MODEL"
+      ],
+      "expected_source": "Work_From_Home_Policy.txt",
+      "expected_fact": "TechNova's standard hybrid working arrangement consists of three office working days and two remote working days per week.",
+      "basic": {
+        "question_id": 8,
+        "evaluated_at_utc": null,
+        "llm_model": "openai/gpt-oss-20b",
+        "judge_model": "openai/gpt-oss-20b",
+        "configuration": {
+          "system": "basic",
+          "top_k": 3,
+          "decompose": false
+        },
+        "status": "not_run",
+        "generation_status": "not_run",
+        "judge_status": "unjudged",
+        "error": null,
+        "answer": null,
+        "sources": [],
+        "unique_sources": [],
+        "duplicate_chunks": 0,
+        "source_hit": null,
+        "contexts": [],
+        "metrics": {
+          "source_precision_at_k": null,
+          "source_recall_at_k": null,
+          "section_precision_at_k": null,
+          "section_recall_at_k": null,
+          "factual_correctness": null,
+          "answer_semantic_similarity": null,
+          "faithfulness": null,
+          "context_relevance": null,
+          "context_precision_at_k": null,
+          "context_embedding_similarity": null,
+          "retrieval_latency_sec": null,
+          "generation_latency_sec": null,
+          "total_latency_sec": null
+        },
+        "judge_details": null,
+        "judge_error": null,
+        "generation_attempts": 0,
+        "generation_retry_count": 0,
+        "judge_retry_count": 0,
+        "total_retry_count": 0,
+        "quota_exhausted": false
+      },
+      "hybrid": {
+        "question_id": 8,
+        "evaluated_at_utc": null,
+        "llm_model": "openai/gpt-oss-20b",
+        "judge_model": "openai/gpt-oss-20b",
+        "configuration": {
+          "system": "hybrid",
+          "top_k": 3,
+          "decompose": true
+        },
+        "status": "not_run",
+        "generation_status": "not_run",
+        "judge_status": "unjudged",
+        "error": null,
+        "answer": null,
+        "sources": [],
+        "unique_sources": [],
+        "duplicate_chunks": 0,
+        "source_hit": null,
+        "contexts": [],
+        "metrics": {
+          "source_precision_at_k": null,
+          "source_recall_at_k": null,
+          "section_precision_at_k": null,
+          "section_recall_at_k": null,
+          "factual_correctness": null,
+          "answer_semantic_similarity": null,
+          "faithfulness": null,
+          "context_relevance": null,
+          "context_precision_at_k": null,
+          "context_embedding_similarity": null,
+          "retrieval_latency_sec": null,
+          "generation_latency_sec": null,
+          "total_latency_sec": null
+        },
+        "judge_details": null,
+        "judge_error": null,
+        "generation_attempts": 0,
+        "generation_retry_count": 0,
+        "judge_retry_count": 0,
+        "total_retry_count": 0,
+        "quota_exhausted": false
+      }
+    },
+    {
+      "id": 9,
+      "category": "Security & Conduct",
+      "answerable": true,
+      "question": "Are employees allowed to share company credentials or disclose confidential data?",
+      "reference_answer": "No. Company credentials must not be shared, and confidential company, customer, or business information must not be disclosed to unauthorized individuals or shared through unauthorized channels.",
+      "relevant_sources": [
+        "Code_of_Conduct.txt",
+        "Work_From_Home_Policy.txt"
+      ],
+      "relevant_sections": [
+        "3. CONFIDENTIALITY",
+        "4. INFORMATION SECURITY",
+        "5. DATA SECURITY"
+      ],
+      "expected_source": "Code_of_Conduct.txt",
+      "expected_fact": "No. Company credentials must not be shared, and confidential company, customer, or business information must not be disclosed to unauthorized individuals or shared through unauthorized channels.",
+      "basic": {
+        "question_id": 9,
+        "evaluated_at_utc": null,
+        "llm_model": "openai/gpt-oss-20b",
+        "judge_model": "openai/gpt-oss-20b",
+        "configuration": {
+          "system": "basic",
+          "top_k": 3,
+          "decompose": false
+        },
+        "status": "not_run",
+        "generation_status": "not_run",
+        "judge_status": "unjudged",
+        "error": null,
+        "answer": null,
+        "sources": [],
+        "unique_sources": [],
+        "duplicate_chunks": 0,
+        "source_hit": null,
+        "contexts": [],
+        "metrics": {
+          "source_precision_at_k": null,
+          "source_recall_at_k": null,
+          "section_precision_at_k": null,
+          "section_recall_at_k": null,
+          "factual_correctness": null,
+          "answer_semantic_similarity": null,
+          "faithfulness": null,
+          "context_relevance": null,
+          "context_precision_at_k": null,
+          "context_embedding_similarity": null,
+          "retrieval_latency_sec": null,
+          "generation_latency_sec": null,
+          "total_latency_sec": null
+        },
+        "judge_details": null,
+        "judge_error": null,
+        "generation_attempts": 0,
+        "generation_retry_count": 0,
+        "judge_retry_count": 0,
+        "total_retry_count": 0,
+        "quota_exhausted": false
+      },
+      "hybrid": {
+        "question_id": 9,
+        "evaluated_at_utc": null,
+        "llm_model": "openai/gpt-oss-20b",
+        "judge_model": "openai/gpt-oss-20b",
+        "configuration": {
+          "system": "hybrid",
+          "top_k": 3,
+          "decompose": true
+        },
+        "status": "not_run",
+        "generation_status": "not_run",
+        "judge_status": "unjudged",
+        "error": null,
+        "answer": null,
+        "sources": [],
+        "unique_sources": [],
+        "duplicate_chunks": 0,
+        "source_hit": null,
+        "contexts": [],
+        "metrics": {
+          "source_precision_at_k": null,
+          "source_recall_at_k": null,
+          "section_precision_at_k": null,
+          "section_recall_at_k": null,
+          "factual_correctness": null,
+          "answer_semantic_similarity": null,
+          "faithfulness": null,
+          "context_relevance": null,
+          "context_precision_at_k": null,
+          "context_embedding_similarity": null,
+          "retrieval_latency_sec": null,
+          "generation_latency_sec": null,
+          "total_latency_sec": null
+        },
+        "judge_details": null,
+        "judge_error": null,
+        "generation_attempts": 0,
+        "generation_retry_count": 0,
+        "judge_retry_count": 0,
+        "total_retry_count": 0,
+        "quota_exhausted": false
+      }
+    },
+    {
+      "id": 10,
+      "category": "Company Overview",
+      "answerable": true,
+      "question": "What employee categories does TechNova Solutions employ and how many employees does it have?",
+      "reference_answer": "TechNova Solutions employs full-time and contractual employees and has approximately 500 employees.",
+      "relevant_sources": [
+        "Employee_Handbook.txt"
+      ],
+      "relevant_sections": [
+        "1. ORGANIZATION OVERVIEW",
+        "2. EMPLOYEE CATEGORIES"
+      ],
+      "expected_source": "Employee_Handbook.txt",
+      "expected_fact": "TechNova Solutions employs full-time and contractual employees and has approximately 500 employees.",
+      "basic": {
+        "question_id": 10,
+        "evaluated_at_utc": null,
+        "llm_model": "openai/gpt-oss-20b",
+        "judge_model": "openai/gpt-oss-20b",
+        "configuration": {
+          "system": "basic",
+          "top_k": 3,
+          "decompose": false
+        },
+        "status": "not_run",
+        "generation_status": "not_run",
+        "judge_status": "unjudged",
+        "error": null,
+        "answer": null,
+        "sources": [],
+        "unique_sources": [],
+        "duplicate_chunks": 0,
+        "source_hit": null,
+        "contexts": [],
+        "metrics": {
+          "source_precision_at_k": null,
+          "source_recall_at_k": null,
+          "section_precision_at_k": null,
+          "section_recall_at_k": null,
+          "factual_correctness": null,
+          "answer_semantic_similarity": null,
+          "faithfulness": null,
+          "context_relevance": null,
+          "context_precision_at_k": null,
+          "context_embedding_similarity": null,
+          "retrieval_latency_sec": null,
+          "generation_latency_sec": null,
+          "total_latency_sec": null
+        },
+        "judge_details": null,
+        "judge_error": null,
+        "generation_attempts": 0,
+        "generation_retry_count": 0,
+        "judge_retry_count": 0,
+        "total_retry_count": 0,
+        "quota_exhausted": false
+      },
+      "hybrid": {
+        "question_id": 10,
+        "evaluated_at_utc": null,
+        "llm_model": "openai/gpt-oss-20b",
+        "judge_model": "openai/gpt-oss-20b",
+        "configuration": {
+          "system": "hybrid",
+          "top_k": 3,
+          "decompose": true
+        },
+        "status": "not_run",
+        "generation_status": "not_run",
+        "judge_status": "unjudged",
+        "error": null,
+        "answer": null,
+        "sources": [],
+        "unique_sources": [],
+        "duplicate_chunks": 0,
+        "source_hit": null,
+        "contexts": [],
+        "metrics": {
+          "source_precision_at_k": null,
+          "source_recall_at_k": null,
+          "section_precision_at_k": null,
+          "section_recall_at_k": null,
+          "factual_correctness": null,
+          "answer_semantic_similarity": null,
+          "faithfulness": null,
+          "context_relevance": null,
+          "context_precision_at_k": null,
+          "context_embedding_similarity": null,
+          "retrieval_latency_sec": null,
+          "generation_latency_sec": null,
+          "total_latency_sec": null
+        },
+        "judge_details": null,
+        "judge_error": null,
+        "generation_attempts": 0,
+        "generation_retry_count": 0,
+        "judge_retry_count": 0,
+        "total_retry_count": 0,
+        "quota_exhausted": false
+      }
+    },
+    {
+      "id": 11,
+      "category": "Attendance Policy",
+      "answerable": true,
+      "question": "What are TechNova Solutions' standard working days and hours, and what is required for overtime?",
+      "reference_answer": "The standard working schedule is Monday to Friday from 9:00 AM to 6:00 PM. Overtime work requires prior approval from the reporting manager and must be recorded according to attendance procedures.",
+      "relevant_sources": [
+        "Attendance_Policy.txt",
+        "Employee_Handbook.txt"
+      ],
+      "relevant_sections": [
+        "1. STANDARD WORKING HOURS",
+        "1. ORGANIZATION OVERVIEW",
+        "5. OVERTIME"
+      ],
+      "expected_source": "Attendance_Policy.txt",
+      "expected_fact": "The standard working schedule is Monday to Friday from 9:00 AM to 6:00 PM. Overtime work requires prior approval from the reporting manager and must be recorded according to attendance procedures.",
+      "basic": {
+        "question_id": 11,
+        "evaluated_at_utc": null,
+        "llm_model": "openai/gpt-oss-20b",
+        "judge_model": "openai/gpt-oss-20b",
+        "configuration": {
+          "system": "basic",
+          "top_k": 3,
+          "decompose": false
+        },
+        "status": "not_run",
+        "generation_status": "not_run",
+        "judge_status": "unjudged",
+        "error": null,
+        "answer": null,
+        "sources": [],
+        "unique_sources": [],
+        "duplicate_chunks": 0,
+        "source_hit": null,
+        "contexts": [],
+        "metrics": {
+          "source_precision_at_k": null,
+          "source_recall_at_k": null,
+          "section_precision_at_k": null,
+          "section_recall_at_k": null,
+          "factual_correctness": null,
+          "answer_semantic_similarity": null,
+          "faithfulness": null,
+          "context_relevance": null,
+          "context_precision_at_k": null,
+          "context_embedding_similarity": null,
+          "retrieval_latency_sec": null,
+          "generation_latency_sec": null,
+          "total_latency_sec": null
+        },
+        "judge_details": null,
+        "judge_error": null,
+        "generation_attempts": 0,
+        "generation_retry_count": 0,
+        "judge_retry_count": 0,
+        "total_retry_count": 0,
+        "quota_exhausted": false
+      },
+      "hybrid": {
+        "question_id": 11,
+        "evaluated_at_utc": null,
+        "llm_model": "openai/gpt-oss-20b",
+        "judge_model": "openai/gpt-oss-20b",
+        "configuration": {
+          "system": "hybrid",
+          "top_k": 3,
+          "decompose": true
+        },
+        "status": "not_run",
+        "generation_status": "not_run",
+        "judge_status": "unjudged",
+        "error": null,
+        "answer": null,
+        "sources": [],
+        "unique_sources": [],
+        "duplicate_chunks": 0,
+        "source_hit": null,
+        "contexts": [],
+        "metrics": {
+          "source_precision_at_k": null,
+          "source_recall_at_k": null,
+          "section_precision_at_k": null,
+          "section_recall_at_k": null,
+          "factual_correctness": null,
+          "answer_semantic_similarity": null,
+          "faithfulness": null,
+          "context_relevance": null,
+          "context_precision_at_k": null,
+          "context_embedding_similarity": null,
+          "retrieval_latency_sec": null,
+          "generation_latency_sec": null,
+          "total_latency_sec": null
+        },
+        "judge_details": null,
+        "judge_error": null,
+        "generation_attempts": 0,
+        "generation_retry_count": 0,
+        "judge_retry_count": 0,
+        "total_retry_count": 0,
+        "quota_exhausted": false
+      }
+    },
+    {
+      "id": 12,
+      "category": "Leave Policy",
+      "answerable": true,
+      "question": "How many days of sick leave and paternity leave do eligible employees receive, and what may HR request for extended illness?",
+      "reference_answer": "Eligible employees receive 10 sick leave days per calendar year and 10 working days of paternity leave. For extended medical absence, HR may request supporting medical documents.",
+      "relevant_sources": [
+        "Leave_Policy.txt"
+      ],
+      "relevant_sections": [
+        "2. SICK LEAVE",
+        "5. PATERNITY LEAVE"
+      ],
+      "expected_source": "Leave_Policy.txt",
+      "expected_fact": "Eligible employees receive 10 sick leave days per calendar year and 10 working days of paternity leave. For extended medical absence, HR may request supporting medical documents.",
+      "basic": {
+        "question_id": 12,
+        "evaluated_at_utc": null,
+        "llm_model": "openai/gpt-oss-20b",
+        "judge_model": "openai/gpt-oss-20b",
+        "configuration": {
+          "system": "basic",
+          "top_k": 3,
+          "decompose": false
+        },
+        "status": "not_run",
+        "generation_status": "not_run",
+        "judge_status": "unjudged",
+        "error": null,
+        "answer": null,
+        "sources": [],
+        "unique_sources": [],
+        "duplicate_chunks": 0,
+        "source_hit": null,
+        "contexts": [],
+        "metrics": {
+          "source_precision_at_k": null,
+          "source_recall_at_k": null,
+          "section_precision_at_k": null,
+          "section_recall_at_k": null,
+          "factual_correctness": null,
+          "answer_semantic_similarity": null,
+          "faithfulness": null,
+          "context_relevance": null,
+          "context_precision_at_k": null,
+          "context_embedding_similarity": null,
+          "retrieval_latency_sec": null,
+          "generation_latency_sec": null,
+          "total_latency_sec": null
+        },
+        "judge_details": null,
+        "judge_error": null,
+        "generation_attempts": 0,
+        "generation_retry_count": 0,
+        "judge_retry_count": 0,
+        "total_retry_count": 0,
+        "quota_exhausted": false
+      },
+      "hybrid": {
+        "question_id": 12,
+        "evaluated_at_utc": null,
+        "llm_model": "openai/gpt-oss-20b",
+        "judge_model": "openai/gpt-oss-20b",
+        "configuration": {
+          "system": "hybrid",
+          "top_k": 3,
+          "decompose": true
+        },
+        "status": "not_run",
+        "generation_status": "not_run",
+        "judge_status": "unjudged",
+        "error": null,
+        "answer": null,
+        "sources": [],
+        "unique_sources": [],
+        "duplicate_chunks": 0,
+        "source_hit": null,
+        "contexts": [],
+        "metrics": {
+          "source_precision_at_k": null,
+          "source_recall_at_k": null,
+          "section_precision_at_k": null,
+          "section_recall_at_k": null,
+          "factual_correctness": null,
+          "answer_semantic_similarity": null,
+          "faithfulness": null,
+          "context_relevance": null,
+          "context_precision_at_k": null,
+          "context_embedding_similarity": null,
+          "retrieval_latency_sec": null,
+          "generation_latency_sec": null,
+          "total_latency_sec": null
+        },
+        "judge_details": null,
+        "judge_error": null,
+        "generation_attempts": 0,
+        "generation_retry_count": 0,
+        "judge_retry_count": 0,
+        "total_retry_count": 0,
+        "quota_exhausted": false
+      }
+    },
+    {
+      "id": 13,
+      "category": "Out of Scope",
+      "answerable": false,
+      "question": "What is TechNova Solutions' international travel allowance or relocation bonus policy?",
+      "reference_answer": "This information is not available in the provided TechNova Solutions HR policy documents.",
+      "relevant_sources": [],
+      "relevant_sections": [],
+      "expected_source": null,
+      "expected_fact": "This information is not available in the provided TechNova Solutions HR policy documents.",
+      "basic": {
+        "question_id": 13,
+        "evaluated_at_utc": null,
+        "llm_model": "openai/gpt-oss-20b",
+        "judge_model": "openai/gpt-oss-20b",
+        "configuration": {
+          "system": "basic",
+          "top_k": 3,
+          "decompose": false
+        },
+        "status": "not_run",
+        "generation_status": "not_run",
+        "judge_status": "unjudged",
+        "error": null,
+        "answer": null,
+        "sources": [],
+        "unique_sources": [],
+        "duplicate_chunks": 0,
+        "source_hit": null,
+        "contexts": [],
+        "metrics": {
+          "source_precision_at_k": null,
+          "source_recall_at_k": null,
+          "section_precision_at_k": null,
+          "section_recall_at_k": null,
+          "factual_correctness": null,
+          "answer_semantic_similarity": null,
+          "faithfulness": null,
+          "context_relevance": null,
+          "context_precision_at_k": null,
+          "context_embedding_similarity": null,
+          "retrieval_latency_sec": null,
+          "generation_latency_sec": null,
+          "total_latency_sec": null
+        },
+        "judge_details": null,
+        "judge_error": null,
+        "generation_attempts": 0,
+        "generation_retry_count": 0,
+        "judge_retry_count": 0,
+        "total_retry_count": 0,
+        "quota_exhausted": false
+      },
+      "hybrid": {
+        "question_id": 13,
+        "evaluated_at_utc": null,
+        "llm_model": "openai/gpt-oss-20b",
+        "judge_model": "openai/gpt-oss-20b",
+        "configuration": {
+          "system": "hybrid",
+          "top_k": 3,
+          "decompose": true
+        },
+        "status": "not_run",
+        "generation_status": "not_run",
+        "judge_status": "unjudged",
+        "error": null,
+        "answer": null,
+        "sources": [],
+        "unique_sources": [],
+        "duplicate_chunks": 0,
+        "source_hit": null,
+        "contexts": [],
+        "metrics": {
+          "source_precision_at_k": null,
+          "source_recall_at_k": null,
+          "section_precision_at_k": null,
+          "section_recall_at_k": null,
+          "factual_correctness": null,
+          "answer_semantic_similarity": null,
+          "faithfulness": null,
+          "context_relevance": null,
+          "context_precision_at_k": null,
+          "context_embedding_similarity": null,
+          "retrieval_latency_sec": null,
+          "generation_latency_sec": null,
+          "total_latency_sec": null
+        },
+        "judge_details": null,
+        "judge_error": null,
+        "generation_attempts": 0,
+        "generation_retry_count": 0,
+        "judge_retry_count": 0,
+        "total_retry_count": 0,
+        "quota_exhausted": false
+      }
+    }
+  ]
+}

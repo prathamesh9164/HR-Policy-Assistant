@@ -1,0 +1,162 @@
+{
+  "decompose_true": {
+    "Q10": {
+      "status": "partial_error",
+      "error": "Generation failed: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kr63vk86evsawttk6h67qg09` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199619, Requested 525. Please try again in 1m2.208s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+      "answer": null,
+      "sources": [
+        "Employee_Handbook.txt",
+        "Employee_Benefits.txt",
+        "Employee_Handbook.txt"
+      ],
+      "unique_sources": [
+        "Employee_Handbook.txt",
+        "Employee_Benefits.txt",
+        "Employee_Handbook.txt"
+      ],
+      "duplicate_chunks": 0,
+      "source_hit": true,
+      "contexts": [
+        "TECHNOVA SOLUTIONS\nEMPLOYEE HANDBOOK\n\n1. ORGANIZATION OVERVIEW\n\nTechNova Solutions is a fictional IT services and consulting\norganization with approximately 500 employees.\n\nThe company operates from Monday to Friday.\nStandard working hours are 9:00 AM to 6:00 PM.",
+        "TECHNOVA SOLUTIONS\nEMPLOYEE BENEFITS POLICY\n\n1. GROUP HEALTH INSURANCE\n\nEligible employees receive group health insurance\ncoverage of up to INR 5,00,000.\n\nCoverage is subject to the terms, conditions\nand exclusions of the insurance policy.",
+        "2. EMPLOYEE CATEGORIES\n\nThe organization employs full-time and contractual employees.\nEmployee benefits and policy eligibility depend on the\nemployment category and applicable policy provisions."
+      ],
+      "metrics": {
+        "source_precision_at_k": 0.6667,
+        "source_recall_at_k": 1.0,
+        "section_precision_at_k": 0.6667,
+        "section_recall_at_k": 1.0,
+        "factual_correctness": null,
+        "answer_semantic_similarity": null,
+        "faithfulness": null,
+        "context_relevance": null,
+        "context_precision_at_k": null,
+        "context_embedding_similarity": 0.6221,
+        "retrieval_latency_sec": 0.0472,
+        "generation_latency_sec": null,
+        "total_latency_sec": 14.7642
+      },
+      "judge_details": null,
+      "judge_error": "Generation failed: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kr63vk86evsawttk6h67qg09` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199619, Requested 525. Please try again in 1m2.208s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+    },
+    "Q11": {
+      "status": "ok",
+      "error": null,
+      "answer": "**Standard working days and hours**  \n- **Days:** Monday through Friday  \n- **Hours:** 9:00\u202fAM to 6:00\u202fPM  \n\n**What is required for overtime**  \n- Overtime must be **approved in advance by the employee\u2019s reporting manager**.  \n- Once approved, the overtime hours must be **recorded according to the organization\u2019s attendance procedures**.",
+      "sources": [
+        "Attendance_Policy.txt",
+        "Attendance_Policy.txt",
+        "Employee_Handbook.txt"
+      ],
+      "unique_sources": [
+        "Attendance_Policy.txt",
+        "Attendance_Policy.txt",
+        "Employee_Handbook.txt"
+      ],
+      "duplicate_chunks": 0,
+      "source_hit": true,
+      "contexts": [
+        "TECHNOVA SOLUTIONS\nATTENDANCE POLICY\n\n1. STANDARD WORKING HOURS\n\nThe standard working schedule is Monday to Friday,\nfrom 9:00 AM to 6:00 PM.\n\nEmployees are expected to complete their scheduled\nworking hours.",
+        "5. OVERTIME\n\nOvertime work requires prior approval from the\nreporting manager.\n\nEmployees must record approved overtime according\nto the organization's attendance procedures.",
+        "TECHNOVA SOLUTIONS\nEMPLOYEE HANDBOOK\n\n1. ORGANIZATION OVERVIEW\n\nTechNova Solutions is a fictional IT services and consulting\norganization with approximately 500 employees.\n\nThe company operates from Monday to Friday.\nStandard working hours are 9:00 AM to 6:00 PM."
+      ],
+      "metrics": {
+        "source_precision_at_k": 1.0,
+        "source_recall_at_k": 1.0,
+        "section_precision_at_k": 1.0,
+        "section_recall_at_k": 1.0,
+        "factual_correctness": null,
+        "answer_semantic_similarity": 0.8463,
+        "faithfulness": null,
+        "context_relevance": null,
+        "context_precision_at_k": null,
+        "context_embedding_similarity": 0.5886,
+        "retrieval_latency_sec": 0.0279,
+        "generation_latency_sec": 85.0854,
+        "total_latency_sec": 85.1134
+      },
+      "judge_details": null,
+      "judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kr63vk86evsawttk6h67qg09` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199951, Requested 1169. Please try again in 8m3.84s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+    }
+  },
+  "decompose_false": {
+    "Q10": {
+      "status": "partial_error",
+      "error": "Generation failed: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kr63vk86evsawttk6h67qg09` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199923, Requested 565. Please try again in 3m30.816s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+      "answer": null,
+      "sources": [
+        "Employee_Handbook.txt",
+        "Employee_Benefits.txt",
+        "Employee_Handbook.txt"
+      ],
+      "unique_sources": [
+        "Employee_Handbook.txt",
+        "Employee_Benefits.txt",
+        "Employee_Handbook.txt"
+      ],
+      "duplicate_chunks": 0,
+      "source_hit": true,
+      "contexts": [
+        "TECHNOVA SOLUTIONS\nEMPLOYEE HANDBOOK\n\n1. ORGANIZATION OVERVIEW\n\nTechNova Solutions is a fictional IT services and consulting\norganization with approximately 500 employees.\n\nThe company operates from Monday to Friday.\nStandard working hours are 9:00 AM to 6:00 PM.",
+        "TECHNOVA SOLUTIONS\nEMPLOYEE BENEFITS POLICY\n\n1. GROUP HEALTH INSURANCE\n\nEligible employees receive group health insurance\ncoverage of up to INR 5,00,000.\n\nCoverage is subject to the terms, conditions\nand exclusions of the insurance policy.",
+        "2. EMPLOYEE CATEGORIES\n\nThe organization employs full-time and contractual employees.\nEmployee benefits and policy eligibility depend on the\nemployment category and applicable policy provisions."
+      ],
+      "metrics": {
+        "source_precision_at_k": 0.6667,
+        "source_recall_at_k": 1.0,
+        "section_precision_at_k": 0.6667,
+        "section_recall_at_k": 1.0,
+        "factual_correctness": null,
+        "answer_semantic_similarity": null,
+        "faithfulness": null,
+        "context_relevance": null,
+        "context_precision_at_k": null,
+        "context_embedding_similarity": 0.6221,
+        "retrieval_latency_sec": 0.0142,
+        "generation_latency_sec": null,
+        "total_latency_sec": 11.9346
+      },
+      "judge_details": null,
+      "judge_error": "Generation failed: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kr63vk86evsawttk6h67qg09` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199923, Requested 565. Please try again in 3m30.816s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+    },
+    "Q11": {
+      "status": "partial_error",
+      "error": "Generation failed: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kr63vk86evsawttk6h67qg09` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199895, Requested 541. Please try again in 3m8.352s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+      "answer": null,
+      "sources": [
+        "Attendance_Policy.txt",
+        "Employee_Handbook.txt",
+        "Work_From_Home_Policy.txt"
+      ],
+      "unique_sources": [
+        "Attendance_Policy.txt",
+        "Employee_Handbook.txt",
+        "Work_From_Home_Policy.txt"
+      ],
+      "duplicate_chunks": 0,
+      "source_hit": true,
+      "contexts": [
+        "TECHNOVA SOLUTIONS\nATTENDANCE POLICY\n\n1. STANDARD WORKING HOURS\n\nThe standard working schedule is Monday to Friday,\nfrom 9:00 AM to 6:00 PM.\n\nEmployees are expected to complete their scheduled\nworking hours.",
+        "TECHNOVA SOLUTIONS\nEMPLOYEE HANDBOOK\n\n1. ORGANIZATION OVERVIEW\n\nTechNova Solutions is a fictional IT services and consulting\norganization with approximately 500 employees.\n\nThe company operates from Monday to Friday.\nStandard working hours are 9:00 AM to 6:00 PM.",
+        "TECHNOVA SOLUTIONS\nWORK FROM HOME POLICY\n\n1. HYBRID WORKING ARRANGEMENT\n\nTechNova follows a hybrid working model.\nThe standard arrangement consists of three office\nworking days and two remote working days per week."
+      ],
+      "metrics": {
+        "source_precision_at_k": 0.6667,
+        "source_recall_at_k": 1.0,
+        "section_precision_at_k": 0.6667,
+        "section_recall_at_k": 0.6667,
+        "factual_correctness": null,
+        "answer_semantic_similarity": null,
+        "faithfulness": null,
+        "context_relevance": null,
+        "context_precision_at_k": null,
+        "context_embedding_similarity": 0.6745,
+        "retrieval_latency_sec": 0.0094,
+        "generation_latency_sec": null,
+        "total_latency_sec": 12.3066
+      },
+      "judge_details": null,
+      "judge_error": "Generation failed: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kr63vk86evsawttk6h67qg09` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199895, Requested 541. Please try again in 3m8.352s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+    }
+  }
+}

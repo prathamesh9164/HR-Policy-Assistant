@@ -11,8 +11,8 @@ def load_hr_documents():
 
     documents = []
 
-    # Find all TXT files
-    file_paths = list(DATA_DIR.glob("*.txt"))
+    # Find all TXT files in deterministic order
+    file_paths = sorted(DATA_DIR.glob("*.txt"))
 
     for file_path in file_paths:
 

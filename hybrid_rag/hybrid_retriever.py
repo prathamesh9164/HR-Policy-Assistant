@@ -2,23 +2,32 @@ from langchain_classic.retrievers import EnsembleRetriever
 
 from basic_rag.vector_store import load_vector_store
 from hybrid_rag.bm25_retriever import get_bm25_retriever
+from hybrid_rag.query_decomposer import DecomposingHybridRetriever
 
 
-def get_hybrid_retriever(k=3, bm25_weight=0.5, semantic_weight=0.5):
-    """Combine BM25 keyword search and ChromaDB semantic search using RRF."""
+def get_hybrid_retriever(k=3, bm25_weight=0.5, semantic_weight=0.5, decompose=False):
+    """Combine ChromaDB semantic search and BM25 keyword search using RRF.
 
-    # Step 1: Create the keyword-based retriever (BM25)
-    bm25_retriever = get_bm25_retriever(k=k)
+    When decompose=True, wraps the semantic-first EnsembleRetriever with
+    DecomposingHybridRetriever to handle multi-clause questions.
+    """
 
-    # Step 2: Load the ChromaDB vector store and create the semantic retriever
+    # Step 1: Load the ChromaDB vector store and create the semantic retriever
     vector_store = load_vector_store()
     semantic_retriever = vector_store.as_retriever(search_kwargs={"k": k})
 
-    # Step 3: Combine both retrievers using EnsembleRetriever (Reciprocal Rank Fusion)
+    # Step 2: Create the keyword-based retriever (BM25)
+    bm25_retriever = get_bm25_retriever(k=k)
+
+    # Step 3: Combine both retrievers using EnsembleRetriever (Reciprocal Rank Fusion).
+    # Semantic candidates enter first so exact equal-weight RRF ties resolve semantically.
     hybrid_retriever = EnsembleRetriever(
-        retrievers=[bm25_retriever, semantic_retriever],
-        weights=[bm25_weight, semantic_weight],
+        retrievers=[semantic_retriever, bm25_retriever],
+        weights=[semantic_weight, bm25_weight],
     )
+
+    if decompose:
+        return DecomposingHybridRetriever(base_retriever=hybrid_retriever, top_k=k)
 
     return hybrid_retriever
 

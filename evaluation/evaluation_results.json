@@ -1,262 +1,1664 @@
-[
-  {
-    "id": 1,
-    "question": "How many casual leave days can an employee take annually?",
-    "expected_source": "Leave_Policy.txt",
-    "expected_fact": "12 casual leave days per calendar year",
+{
+  "metadata": {
+    "evaluated_at_utc": "2026-12-07T08:52:40.614163+00:00",
+    "dataset_path": "test_dataset.json",
+    "dataset_size": 13,
+    "top_k": 3,
+    "llm_model": "openai/gpt-oss-20b",
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "warmup_performed": true,
+    "judge_init_error": null
+  },
+  "summary": {
     "basic": {
-      "answer": "An employee is entitled to **12 casual leave days per calendar year**.",
-      "sources": [
-        "Leave_Policy.txt",
-        "Leave_Policy.txt",
-        "Leave_Policy.txt"
-      ],
-      "source_hit": true,
-      "time_sec": 0.85
+      "total_questions": 13,
+      "answerable_questions": 12,
+      "successful_runs": 9,
+      "source_hits": 12,
+      "total_duplicate_chunks": 0,
+      "metrics": {
+        "source_precision_at_k": {
+          "mean": 0.7778,
+          "median": 0.8334,
+          "valid_count": 12,
+          "missing_count": 1
+        },
+        "source_recall_at_k": {
+          "mean": 1.0,
+          "median": 1.0,
+          "valid_count": 12,
+          "missing_count": 1
+        },
+        "section_precision_at_k": {
+          "mean": 0.4722,
+          "median": 0.3333,
+          "valid_count": 12,
+          "missing_count": 1
+        },
+        "section_recall_at_k": {
+          "mean": 0.9306,
+          "median": 1.0,
+          "valid_count": 12,
+          "missing_count": 1
+        },
+        "factual_correctness": {
+          "mean": 0.8542,
+          "median": 1.0,
+          "valid_count": 8,
+          "missing_count": 5
+        },
+        "answer_semantic_similarity": {
+          "mean": 0.8871,
+          "median": 0.9065,
+          "valid_count": 9,
+          "missing_count": 4
+        },
+        "faithfulness": {
+          "mean": 0.9375,
+          "median": 1.0,
+          "valid_count": 8,
+          "missing_count": 5
+        },
+        "context_relevance": {
+          "mean": 0.375,
+          "median": 0.3333,
+          "valid_count": 8,
+          "missing_count": 5
+        },
+        "context_precision_at_k": {
+          "mean": 1.0,
+          "median": 1.0,
+          "valid_count": 8,
+          "missing_count": 5
+        },
+        "context_embedding_similarity": {
+          "mean": 0.577,
+          "median": 0.5801,
+          "valid_count": 13,
+          "missing_count": 0
+        },
+        "retrieval_latency_sec": {
+          "mean": 0.0213,
+          "median": 0.0203,
+          "valid_count": 13,
+          "missing_count": 0
+        },
+        "generation_latency_sec": {
+          "mean": 1.351,
+          "median": 0.5888,
+          "valid_count": 9,
+          "missing_count": 4
+        },
+        "total_latency_sec": {
+          "mean": 3.7712,
+          "median": 1.6111,
+          "valid_count": 13,
+          "missing_count": 0
+        }
+      }
     },
     "hybrid": {
-      "answer": "Employees are entitled to **12 casual leave days per calendar year** (subject to eligibility).",
-      "sources": [
-        "Leave_Policy.txt",
-        "Leave_Policy.txt",
-        "Leave_Policy.txt"
-      ],
-      "source_hit": true,
-      "time_sec": 0.93
+      "total_questions": 13,
+      "answerable_questions": 12,
+      "successful_runs": 9,
+      "source_hits": 12,
+      "total_duplicate_chunks": 0,
+      "metrics": {
+        "source_precision_at_k": {
+          "mean": 0.75,
+          "median": 0.6667,
+          "valid_count": 12,
+          "missing_count": 1
+        },
+        "source_recall_at_k": {
+          "mean": 1.0,
+          "median": 1.0,
+          "valid_count": 12,
+          "missing_count": 1
+        },
+        "section_precision_at_k": {
+          "mean": 0.4722,
+          "median": 0.3333,
+          "valid_count": 12,
+          "missing_count": 1
+        },
+        "section_recall_at_k": {
+          "mean": 0.9445,
+          "median": 1.0,
+          "valid_count": 12,
+          "missing_count": 1
+        },
+        "factual_correctness": {
+          "mean": 0.9074,
+          "median": 1.0,
+          "valid_count": 9,
+          "missing_count": 4
+        },
+        "answer_semantic_similarity": {
+          "mean": 0.8596,
+          "median": 0.8881,
+          "valid_count": 9,
+          "missing_count": 4
+        },
+        "faithfulness": {
+          "mean": 0.9722,
+          "median": 1.0,
+          "valid_count": 9,
+          "missing_count": 4
+        },
+        "context_relevance": {
+          "mean": 0.4444,
+          "median": 0.3333,
+          "valid_count": 9,
+          "missing_count": 4
+        },
+        "context_precision_at_k": {
+          "mean": 1.0,
+          "median": 1.0,
+          "valid_count": 9,
+          "missing_count": 4
+        },
+        "context_embedding_similarity": {
+          "mean": 0.5268,
+          "median": 0.5529,
+          "valid_count": 13,
+          "missing_count": 0
+        },
+        "retrieval_latency_sec": {
+          "mean": 0.0253,
+          "median": 0.0248,
+          "valid_count": 13,
+          "missing_count": 0
+        },
+        "generation_latency_sec": {
+          "mean": 2.1018,
+          "median": 0.5731,
+          "valid_count": 9,
+          "missing_count": 4
+        },
+        "total_latency_sec": {
+          "mean": 4.378,
+          "median": 1.508,
+          "valid_count": 13,
+          "missing_count": 0
+        }
+      }
     }
   },
-  {
-    "id": 2,
-    "question": "What is the grace period for late arrival and after what time is an employee marked late?",
-    "expected_source": "Attendance_Policy.txt",
-    "expected_fact": "15-minute grace period; arriving after 9:15 AM is considered late",
-    "basic": {
-      "answer": "The grace period for late arrival is **15 minutes**.  \nEmployees are marked late if they arrive **after 9:15\u202fAM**.",
-      "sources": [
-        "Attendance_Policy.txt",
-        "Attendance_Policy.txt",
+  "results": [
+    {
+      "id": 1,
+      "category": "Leave Policy",
+      "answerable": true,
+      "question": "How many casual leave days can an employee take annually?",
+      "reference_answer": "Eligible employees receive 12 casual leave days per calendar year.",
+      "relevant_sources": [
         "Leave_Policy.txt"
       ],
-      "source_hit": true,
-      "time_sec": 0.64
+      "relevant_sections": [
+        "1. CASUAL LEAVE"
+      ],
+      "expected_source": "Leave_Policy.txt",
+      "expected_fact": "Eligible employees receive 12 casual leave days per calendar year.",
+      "basic": {
+        "status": "ok",
+        "error": null,
+        "answer": "An employee is entitled to **12 casual leave days per calendar year**.",
+        "sources": [
+          "Leave_Policy.txt",
+          "Leave_Policy.txt",
+          "Leave_Policy.txt"
+        ],
+        "unique_sources": [
+          "Leave_Policy.txt",
+          "Leave_Policy.txt",
+          "Leave_Policy.txt"
+        ],
+        "duplicate_chunks": 0,
+        "source_hit": true,
+        "contexts": [
+          "TECHNOVA SOLUTIONS\nLEAVE POLICY\n\n1. CASUAL LEAVE\n\nEligible employees receive 12 casual leave days per calendar year.\nCasual leave is intended for personal and urgent requirements.\nEmployees should submit leave requests through the HR system\nand obtain manager approval.",
+          "3. EARNED LEAVE\n\nEligible employees receive 15 earned leave days per calendar year.\nEarned leave should generally be requested in advance.\nApproval depends on workload and manager availability.",
+          "2. SICK LEAVE\n\nEligible employees receive 10 sick leave days per calendar year.\nEmployees should inform their reporting manager when unable\nto attend work due to illness.\n\nFor extended medical absence, supporting medical documents\nmay be requested by HR."
+        ],
+        "metrics": {
+          "source_precision_at_k": 1.0,
+          "source_recall_at_k": 1.0,
+          "section_precision_at_k": 0.3333,
+          "section_recall_at_k": 1.0,
+          "factual_correctness": 1.0,
+          "answer_semantic_similarity": 0.8836,
+          "faithfulness": 1.0,
+          "context_relevance": 0.3333,
+          "context_precision_at_k": 1.0,
+          "context_embedding_similarity": 0.5801,
+          "retrieval_latency_sec": 0.0236,
+          "generation_latency_sec": 1.5874,
+          "total_latency_sec": 1.6111
+        },
+        "judge_details": {
+          "tp_facts": 1,
+          "fp_facts": 0,
+          "fn_facts": 0,
+          "contradiction_detected": false,
+          "abstention_correct": null,
+          "answer_correctness_reason": "Matches reference answer exactly.",
+          "supported_claims": 1,
+          "unsupported_claims": 0,
+          "valid_abstention_claims": 0,
+          "faithfulness_reason": "Generated answer is fully supported by retrieved context.",
+          "relevant_context_indices": [
+            1
+          ],
+          "context_relevance_reason": "Chunk 1 contains the specific policy statement about casual leave days."
+        },
+        "judge_error": null
+      },
+      "hybrid": {
+        "status": "ok",
+        "error": null,
+        "answer": "An employee is entitled to **12 casual leave days per calendar year**.",
+        "sources": [
+          "Leave_Policy.txt",
+          "Employee_Benefits.txt",
+          "Leave_Policy.txt"
+        ],
+        "unique_sources": [
+          "Leave_Policy.txt",
+          "Employee_Benefits.txt",
+          "Leave_Policy.txt"
+        ],
+        "duplicate_chunks": 0,
+        "source_hit": true,
+        "contexts": [
+          "TECHNOVA SOLUTIONS\nLEAVE POLICY\n\n1. CASUAL LEAVE\n\nEligible employees receive 12 casual leave days per calendar year.\nCasual leave is intended for personal and urgent requirements.\nEmployees should submit leave requests through the HR system\nand obtain manager approval.",
+          "4. EMPLOYEE ASSISTANCE PROGRAM\n\nThe organization provides an Employee Assistance\nProgram to eligible employees.\n\nEmployees can contact HR for program details.",
+          "3. EARNED LEAVE\n\nEligible employees receive 15 earned leave days per calendar year.\nEarned leave should generally be requested in advance.\nApproval depends on workload and manager availability."
+        ],
+        "metrics": {
+          "source_precision_at_k": 0.6667,
+          "source_recall_at_k": 1.0,
+          "section_precision_at_k": 0.3333,
+          "section_recall_at_k": 1.0,
+          "factual_correctness": 1.0,
+          "answer_semantic_similarity": 0.8836,
+          "faithfulness": 1.0,
+          "context_relevance": 0.3333,
+          "context_precision_at_k": 1.0,
+          "context_embedding_similarity": 0.4259,
+          "retrieval_latency_sec": 0.0244,
+          "generation_latency_sec": 0.3182,
+          "total_latency_sec": 0.3427
+        },
+        "judge_details": {
+          "tp_facts": 1,
+          "fp_facts": 0,
+          "fn_facts": 0,
+          "contradiction_detected": false,
+          "abstention_correct": null,
+          "answer_correctness_reason": "Matches reference answer exactly.",
+          "supported_claims": 1,
+          "unsupported_claims": 0,
+          "valid_abstention_claims": 0,
+          "faithfulness_reason": "Generated answer is directly supported by retrieved context.",
+          "relevant_context_indices": [
+            1
+          ],
+          "context_relevance_reason": "Chunk 1 contains the casual leave policy statement."
+        },
+        "judge_error": null
+      }
     },
-    "hybrid": {
-      "answer": "The grace period for late arrival is **15 minutes**.  \nAn employee is marked late if they arrive **after 9:15\u202fAM**.",
-      "sources": [
-        "Attendance_Policy.txt",
-        "Code_of_Conduct.txt",
+    {
+      "id": 2,
+      "category": "Attendance Policy",
+      "answerable": true,
+      "question": "What is the grace period for late arrival and after what time is an employee marked late?",
+      "reference_answer": "The organization provides a 15-minute grace period, and employees arriving after 9:15 AM are considered late.",
+      "relevant_sources": [
         "Attendance_Policy.txt"
       ],
-      "source_hit": true,
-      "time_sec": 0.4
-    }
-  },
-  {
-    "id": 3,
-    "question": "When is an absence classified as a half-day absence?",
-    "expected_source": "Attendance_Policy.txt",
-    "expected_fact": "Absence exceeding four working hours, subject to manager and HR review",
-    "basic": {
-      "answer": "An absence is classified as a half\u2011day when it **exceeds four working hours** and is then subject to review by the employee\u2019s manager and HR.",
-      "sources": [
-        "Attendance_Policy.txt",
-        "Leave_Policy.txt",
-        "Leave_Policy.txt"
+      "relevant_sections": [
+        "2. GRACE PERIOD"
       ],
-      "source_hit": true,
-      "time_sec": 0.37
+      "expected_source": "Attendance_Policy.txt",
+      "expected_fact": "The organization provides a 15-minute grace period, and employees arriving after 9:15 AM are considered late.",
+      "basic": {
+        "status": "ok",
+        "error": null,
+        "answer": "**Grace period:** 15 minutes  \n**Late arrival threshold:** Employees arriving after **9:15\u202fAM** are considered late.",
+        "sources": [
+          "Attendance_Policy.txt",
+          "Attendance_Policy.txt",
+          "Work_From_Home_Policy.txt"
+        ],
+        "unique_sources": [
+          "Attendance_Policy.txt",
+          "Attendance_Policy.txt",
+          "Work_From_Home_Policy.txt"
+        ],
+        "duplicate_chunks": 0,
+        "source_hit": true,
+        "contexts": [
+          "2. GRACE PERIOD\n\nThe organization provides a 15-minute grace period.\nEmployees arriving after 9:15 AM are considered late.",
+          "3. LATE ARRIVAL\n\nEmployees who expect to arrive late should inform\ntheir reporting manager as early as possible.\n\nRepeated late arrivals may be reviewed by HR.",
+          "6. OFFICE ATTENDANCE\n\nEmployees must follow their assigned office\nattendance schedule unless an alternative\narrangement has been approved."
+        ],
+        "metrics": {
+          "source_precision_at_k": 0.6667,
+          "source_recall_at_k": 1.0,
+          "section_precision_at_k": 0.3333,
+          "section_recall_at_k": 1.0,
+          "factual_correctness": 1.0,
+          "answer_semantic_similarity": 0.8892,
+          "faithfulness": 1.0,
+          "context_relevance": 0.3333,
+          "context_precision_at_k": 1.0,
+          "context_embedding_similarity": 0.6119,
+          "retrieval_latency_sec": 0.0168,
+          "generation_latency_sec": 0.5874,
+          "total_latency_sec": 0.6043
+        },
+        "judge_details": {
+          "tp_facts": 2,
+          "fp_facts": 0,
+          "fn_facts": 0,
+          "contradiction_detected": false,
+          "abstention_correct": null,
+          "answer_correctness_reason": "Accurately matches reference answer.",
+          "supported_claims": 2,
+          "unsupported_claims": 0,
+          "valid_abstention_claims": 0,
+          "faithfulness_reason": "All claims are supported by context.",
+          "relevant_context_indices": [
+            1
+          ],
+          "context_relevance_reason": "Chunk 1 contains the required information."
+        },
+        "judge_error": null
+      },
+      "hybrid": {
+        "status": "ok",
+        "error": null,
+        "answer": "**Grace period:** 15 minutes.  \n**Late arrival threshold:** Employees arriving after 9:15\u202fAM are considered late.",
+        "sources": [
+          "Attendance_Policy.txt",
+          "Attendance_Policy.txt",
+          "Code_of_Conduct.txt"
+        ],
+        "unique_sources": [
+          "Attendance_Policy.txt",
+          "Attendance_Policy.txt",
+          "Code_of_Conduct.txt"
+        ],
+        "duplicate_chunks": 0,
+        "source_hit": true,
+        "contexts": [
+          "2. GRACE PERIOD\n\nThe organization provides a 15-minute grace period.\nEmployees arriving after 9:15 AM are considered late.",
+          "3. LATE ARRIVAL\n\nEmployees who expect to arrive late should inform\ntheir reporting manager as early as possible.\n\nRepeated late arrivals may be reviewed by HR.",
+          "7. EMPLOYEE RESPONSIBILITY\n\nEvery employee is responsible for understanding\nand following the organization's code of conduct."
+        ],
+        "metrics": {
+          "source_precision_at_k": 0.6667,
+          "source_recall_at_k": 1.0,
+          "section_precision_at_k": 0.3333,
+          "section_recall_at_k": 1.0,
+          "factual_correctness": 1.0,
+          "answer_semantic_similarity": 0.8881,
+          "faithfulness": 1.0,
+          "context_relevance": 0.3333,
+          "context_precision_at_k": 1.0,
+          "context_embedding_similarity": 0.5397,
+          "retrieval_latency_sec": 0.0288,
+          "generation_latency_sec": 0.5731,
+          "total_latency_sec": 0.602
+        },
+        "judge_details": {
+          "tp_facts": 2,
+          "fp_facts": 0,
+          "fn_facts": 0,
+          "contradiction_detected": false,
+          "abstention_correct": null,
+          "answer_correctness_reason": "Matches reference answer exactly.",
+          "supported_claims": 2,
+          "unsupported_claims": 0,
+          "valid_abstention_claims": 0,
+          "faithfulness_reason": "Both facts are present in retrieved context.",
+          "relevant_context_indices": [
+            1
+          ],
+          "context_relevance_reason": "Chunk 1 contains the required information."
+        },
+        "judge_error": null
+      }
     },
-    "hybrid": {
-      "answer": "An absence is classified as a half\u2011day when it exceeds **four working hours**. This classification is subject to review by the employee\u2019s manager and HR.",
-      "sources": [
-        "Attendance_Policy.txt",
-        "Attendance_Policy.txt",
-        "Leave_Policy.txt"
-      ],
-      "source_hit": true,
-      "time_sec": 0.81
-    }
-  },
-  {
-    "id": 4,
-    "question": "What is the group health insurance coverage amount for eligible employees?",
-    "expected_source": "Employee_Benefits.txt",
-    "expected_fact": "Up to INR 5,00,000",
-    "basic": {
-      "answer": "The group health insurance coverage for eligible employees is up to **INR\u202f5,00,000**.",
-      "sources": [
-        "Employee_Benefits.txt",
-        "Employee_Benefits.txt",
-        "Employee_Benefits.txt"
-      ],
-      "source_hit": true,
-      "time_sec": 0.52
-    },
-    "hybrid": {
-      "answer": "The group health insurance coverage for eligible employees is up to **INR\u202f5,00,000**.",
-      "sources": [
-        "Employee_Benefits.txt",
-        "Employee_Benefits.txt",
-        "Code_of_Conduct.txt"
-      ],
-      "source_hit": true,
-      "time_sec": 0.9
-    }
-  },
-  {
-    "id": 5,
-    "question": "How much can employees claim for monthly internet reimbursement under the hybrid arrangement?",
-    "expected_source": "Employee_Benefits.txt",
-    "expected_fact": "Up to INR 1,000 per month with valid supporting bills",
-    "basic": {
-      "answer": "Employees can claim up to **INR\u202f1,000 per month** for internet expenses when they are working under an approved hybrid arrangement. This amount is available only to employees who meet the eligibility criteria for the hybrid work model.",
-      "sources": [
-        "Employee_Benefits.txt",
-        "Work_From_Home_Policy.txt",
-        "Employee_Benefits.txt"
-      ],
-      "source_hit": true,
-      "time_sec": 0.75
-    },
-    "hybrid": {
-      "answer": "Employees can claim up to **INR\u202f1,000 per month** for internet expenses under the approved hybrid arrangement.",
-      "sources": [
-        "Employee_Benefits.txt",
-        "Employee_Benefits.txt",
-        "Employee_Benefits.txt"
-      ],
-      "source_hit": true,
-      "time_sec": 0.74
-    }
-  },
-  {
-    "id": 6,
-    "question": "What is the annual learning and certification allowance?",
-    "expected_source": "Employee_Benefits.txt",
-    "expected_fact": "INR 10,000 per year for relevant training/certification subject to approval",
-    "basic": {
-      "answer": "The annual learning and certification allowance is **INR\u202f10,000** for eligible employees.",
-      "sources": [
-        "Employee_Benefits.txt",
-        "Employee_Benefits.txt",
-        "Leave_Policy.txt"
-      ],
-      "source_hit": true,
-      "time_sec": 0.3
-    },
-    "hybrid": {
-      "answer": "The annual learning and certification allowance is **INR\u202f10,000** for eligible employees.",
-      "sources": [
-        "Employee_Benefits.txt",
-        "Code_of_Conduct.txt",
-        "Employee_Benefits.txt"
-      ],
-      "source_hit": true,
-      "time_sec": 0.53
-    }
-  },
-  {
-    "id": 7,
-    "question": "How many weeks of maternity leave are eligible employees entitled to?",
-    "expected_source": "Leave_Policy.txt",
-    "expected_fact": "26 weeks of maternity leave",
-    "basic": {
-      "answer": "Eligible employees are entitled to **26 weeks of maternity leave** (subject to the applicable eligibility requirements and governing employment regulations).",
-      "sources": [
-        "Leave_Policy.txt",
-        "Leave_Policy.txt",
-        "Leave_Policy.txt"
-      ],
-      "source_hit": true,
-      "time_sec": 0.48
-    },
-    "hybrid": {
-      "answer": "Eligible employees are entitled to **26 weeks of maternity leave** (subject to the applicable eligibility requirements and governing employment regulations).",
-      "sources": [
-        "Leave_Policy.txt",
-        "Leave_Policy.txt",
-        "Leave_Policy.txt"
-      ],
-      "source_hit": true,
-      "time_sec": 0.68
-    }
-  },
-  {
-    "id": 8,
-    "question": "What is the standard hybrid working schedule for office and remote days?",
-    "expected_source": "Work_From_Home_Policy.txt",
-    "expected_fact": "3 office working days and 2 remote working days per week",
-    "basic": {
-      "answer": "The standard hybrid working schedule at TechNova Solutions is **three days in the office and two days working remotely each week**. This arrangement applies to employees who meet the role\u2011eligibility criteria and have received approval from their reporting manager.",
-      "sources": [
-        "Work_From_Home_Policy.txt",
-        "Employee_Handbook.txt",
+    {
+      "id": 3,
+      "category": "Attendance Policy",
+      "answerable": true,
+      "question": "When is an absence classified as a half-day absence?",
+      "reference_answer": "An absence exceeding four working hours may be classified as a half-day absence, subject to manager and HR review.",
+      "relevant_sources": [
         "Attendance_Policy.txt"
       ],
-      "source_hit": true,
-      "time_sec": 0.91
+      "relevant_sections": [
+        "4. HALF-DAY ABSENCE"
+      ],
+      "expected_source": "Attendance_Policy.txt",
+      "expected_fact": "An absence exceeding four working hours may be classified as a half-day absence, subject to manager and HR review.",
+      "basic": {
+        "status": "ok",
+        "error": null,
+        "answer": "An absence is classified as a half\u2011day absence when it **exceeds four working hours**, and this classification is subject to review by the employee\u2019s manager and HR.",
+        "sources": [
+          "Attendance_Policy.txt",
+          "Leave_Policy.txt",
+          "Work_From_Home_Policy.txt"
+        ],
+        "unique_sources": [
+          "Attendance_Policy.txt",
+          "Leave_Policy.txt",
+          "Work_From_Home_Policy.txt"
+        ],
+        "duplicate_chunks": 0,
+        "source_hit": true,
+        "contexts": [
+          "4. HALF-DAY ABSENCE\n\nAn absence exceeding four working hours may be\nclassified as a half-day absence, subject to\nmanager and HR review.",
+          "2. SICK LEAVE\n\nEligible employees receive 10 sick leave days per calendar year.\nEmployees should inform their reporting manager when unable\nto attend work due to illness.\n\nFor extended medical absence, supporting medical documents\nmay be requested by HR.",
+          "4. AVAILABILITY\n\nEmployees working remotely must remain reachable\nduring their scheduled working hours.\n\nEmployees must attend scheduled meetings and\ncomplete assigned responsibilities."
+        ],
+        "metrics": {
+          "source_precision_at_k": 0.3333,
+          "source_recall_at_k": 1.0,
+          "section_precision_at_k": 0.3333,
+          "section_recall_at_k": 1.0,
+          "factual_correctness": 1.0,
+          "answer_semantic_similarity": 0.9603,
+          "faithfulness": 1.0,
+          "context_relevance": 0.3333,
+          "context_precision_at_k": 1.0,
+          "context_embedding_similarity": 0.5336,
+          "retrieval_latency_sec": 0.0183,
+          "generation_latency_sec": 0.5346,
+          "total_latency_sec": 0.553
+        },
+        "judge_details": {
+          "tp_facts": 1,
+          "fp_facts": 0,
+          "fn_facts": 0,
+          "contradiction_detected": false,
+          "abstention_correct": null,
+          "answer_correctness_reason": "Matches reference answer exactly.",
+          "supported_claims": 1,
+          "unsupported_claims": 0,
+          "valid_abstention_claims": 0,
+          "faithfulness_reason": "Directly supported by retrieved context chunk 1.",
+          "relevant_context_indices": [
+            1
+          ],
+          "context_relevance_reason": "Chunk 1 contains the exact policy statement about half\u2011day absences."
+        },
+        "judge_error": null
+      },
+      "hybrid": {
+        "status": "ok",
+        "error": null,
+        "answer": "An absence is classified as a half\u2011day when it exceeds **four working hours**, and this classification is subject to review by the employee\u2019s manager and HR.",
+        "sources": [
+          "Attendance_Policy.txt",
+          "Leave_Policy.txt",
+          "Attendance_Policy.txt"
+        ],
+        "unique_sources": [
+          "Attendance_Policy.txt",
+          "Leave_Policy.txt",
+          "Attendance_Policy.txt"
+        ],
+        "duplicate_chunks": 0,
+        "source_hit": true,
+        "contexts": [
+          "4. HALF-DAY ABSENCE\n\nAn absence exceeding four working hours may be\nclassified as a half-day absence, subject to\nmanager and HR review.",
+          "2. SICK LEAVE\n\nEligible employees receive 10 sick leave days per calendar year.\nEmployees should inform their reporting manager when unable\nto attend work due to illness.\n\nFor extended medical absence, supporting medical documents\nmay be requested by HR.",
+          "3. LATE ARRIVAL\n\nEmployees who expect to arrive late should inform\ntheir reporting manager as early as possible.\n\nRepeated late arrivals may be reviewed by HR."
+        ],
+        "metrics": {
+          "source_precision_at_k": 0.6667,
+          "source_recall_at_k": 1.0,
+          "section_precision_at_k": 0.3333,
+          "section_recall_at_k": 1.0,
+          "factual_correctness": 1.0,
+          "answer_semantic_similarity": 0.943,
+          "faithfulness": 1.0,
+          "context_relevance": 0.3333,
+          "context_precision_at_k": 1.0,
+          "context_embedding_similarity": 0.46,
+          "retrieval_latency_sec": 0.017,
+          "generation_latency_sec": 0.4483,
+          "total_latency_sec": 0.4653
+        },
+        "judge_details": {
+          "tp_facts": 1,
+          "fp_facts": 0,
+          "fn_facts": 0,
+          "contradiction_detected": false,
+          "abstention_correct": null,
+          "answer_correctness_reason": "Matches reference answer.",
+          "supported_claims": 1,
+          "unsupported_claims": 0,
+          "valid_abstention_claims": 0,
+          "faithfulness_reason": "Accurately reflects retrieved context.",
+          "relevant_context_indices": [
+            1
+          ],
+          "context_relevance_reason": "Chunk 1 contains the rule about half\u2011day absence."
+        },
+        "judge_error": null
+      }
     },
-    "hybrid": {
-      "answer": "The standard hybrid working schedule at TechNova Solutions is **three days in the office and two days working remotely each week**.",
-      "sources": [
-        "Work_From_Home_Policy.txt",
-        "Employee_Handbook.txt",
-        "Work_From_Home_Policy.txt"
-      ],
-      "source_hit": true,
-      "time_sec": 0.54
-    }
-  },
-  {
-    "id": 9,
-    "question": "Are employees allowed to share company credentials or disclose confidential data?",
-    "expected_source": "Code_of_Conduct.txt",
-    "expected_fact": "No; company credentials must not be shared and confidential info must not be disclosed",
-    "basic": {
-      "answer": "**Answer**\n\nNo.  \n- **Company credentials** may **not** be shared under any circumstances.  \n- **Confidential company information** must **not** be disclosed to unauthorized individuals or through unauthorized channels.  \n\nThese rules apply to all employees, whether working in\u2011office or remotely, and are part of the confidentiality and information\u2011security policies.",
-      "sources": [
-        "Code_of_Conduct.txt",
-        "Work_From_Home_Policy.txt",
-        "Work_From_Home_Policy.txt"
-      ],
-      "source_hit": true,
-      "time_sec": 0.93
-    },
-    "hybrid": {
-      "answer": "No.  \n- **Company credentials** must not be shared (Information Security section).  \n- **Confidential data** (company, customer, or business information) may not be disclosed to unauthorized individuals (Confidentiality section).",
-      "sources": [
-        "Code_of_Conduct.txt",
-        "Employee_Benefits.txt",
-        "Work_From_Home_Policy.txt"
-      ],
-      "source_hit": true,
-      "time_sec": 0.74
-    }
-  },
-  {
-    "id": 10,
-    "question": "What employee categories does TechNova Solutions employ and how many employees does it have?",
-    "expected_source": "Employee_Handbook.txt",
-    "expected_fact": "Full-time and contractual employees; approximately 500 employees",
-    "basic": {
-      "answer": "TechNova Solutions employs **full\u2011time** and **contractual** employees.  \nThe company has **approximately 500 employees**.",
-      "sources": [
-        "Employee_Handbook.txt",
-        "Employee_Benefits.txt",
-        "Work_From_Home_Policy.txt"
-      ],
-      "source_hit": true,
-      "time_sec": 0.6
-    },
-    "hybrid": {
-      "answer": "TechNova Solutions employs **full\u2011time** and **contractual** employees, and the company has **approximately 500 employees**.",
-      "sources": [
-        "Employee_Handbook.txt",
-        "Code_of_Conduct.txt",
+    {
+      "id": 4,
+      "category": "Employee Benefits",
+      "answerable": true,
+      "question": "What is the group health insurance coverage amount for eligible employees?",
+      "reference_answer": "Eligible employees receive group health insurance coverage of up to INR 5,00,000, subject to the terms, conditions, and exclusions of the insurance policy.",
+      "relevant_sources": [
         "Employee_Benefits.txt"
       ],
-      "source_hit": true,
-      "time_sec": 0.87
+      "relevant_sections": [
+        "1. GROUP HEALTH INSURANCE"
+      ],
+      "expected_source": "Employee_Benefits.txt",
+      "expected_fact": "Eligible employees receive group health insurance coverage of up to INR 5,00,000, subject to the terms, conditions, and exclusions of the insurance policy.",
+      "basic": {
+        "status": "ok",
+        "error": null,
+        "answer": "The group health insurance coverage for eligible employees is up to **INR\u202f5,00,000**.",
+        "sources": [
+          "Employee_Benefits.txt",
+          "Employee_Benefits.txt",
+          "Employee_Benefits.txt"
+        ],
+        "unique_sources": [
+          "Employee_Benefits.txt",
+          "Employee_Benefits.txt",
+          "Employee_Benefits.txt"
+        ],
+        "duplicate_chunks": 0,
+        "source_hit": true,
+        "contexts": [
+          "TECHNOVA SOLUTIONS\nEMPLOYEE BENEFITS POLICY\n\n1. GROUP HEALTH INSURANCE\n\nEligible employees receive group health insurance\ncoverage of up to INR 5,00,000.\n\nCoverage is subject to the terms, conditions\nand exclusions of the insurance policy.",
+          "5. BENEFIT ELIGIBILITY\n\nBenefits depend on employment category and\nthe applicable organizational policy.",
+          "2. INTERNET REIMBURSEMENT\n\nEligible employees working under the approved\nhybrid arrangement can claim internet expenses\nup to INR 1,000 per month.\n\nClaims must include valid supporting bills."
+        ],
+        "metrics": {
+          "source_precision_at_k": 1.0,
+          "source_recall_at_k": 1.0,
+          "section_precision_at_k": 0.3333,
+          "section_recall_at_k": 1.0,
+          "factual_correctness": 0.6667,
+          "answer_semantic_similarity": 0.9065,
+          "faithfulness": 1.0,
+          "context_relevance": 0.3333,
+          "context_precision_at_k": 1.0,
+          "context_embedding_similarity": 0.488,
+          "retrieval_latency_sec": 0.019,
+          "generation_latency_sec": 0.5838,
+          "total_latency_sec": 0.6029
+        },
+        "judge_details": {
+          "tp_facts": 1,
+          "fp_facts": 0,
+          "fn_facts": 1,
+          "contradiction_detected": false,
+          "abstention_correct": null,
+          "answer_correctness_reason": "Accurately states coverage amount; omits policy terms but question only asks amount.",
+          "supported_claims": 1,
+          "unsupported_claims": 0,
+          "valid_abstention_claims": 0,
+          "faithfulness_reason": "Claim supported by context 1.",
+          "relevant_context_indices": [
+            1
+          ],
+          "context_relevance_reason": "Chunk 1 contains the coverage amount."
+        },
+        "judge_error": null
+      },
+      "hybrid": {
+        "status": "ok",
+        "error": null,
+        "answer": "The group health insurance coverage for eligible employees is **up to INR\u202f5,00,000**.",
+        "sources": [
+          "Employee_Benefits.txt",
+          "Leave_Policy.txt",
+          "Employee_Benefits.txt"
+        ],
+        "unique_sources": [
+          "Employee_Benefits.txt",
+          "Leave_Policy.txt",
+          "Employee_Benefits.txt"
+        ],
+        "duplicate_chunks": 0,
+        "source_hit": true,
+        "contexts": [
+          "TECHNOVA SOLUTIONS\nEMPLOYEE BENEFITS POLICY\n\n1. GROUP HEALTH INSURANCE\n\nEligible employees receive group health insurance\ncoverage of up to INR 5,00,000.\n\nCoverage is subject to the terms, conditions\nand exclusions of the insurance policy.",
+          "TECHNOVA SOLUTIONS\nLEAVE POLICY\n\n1. CASUAL LEAVE\n\nEligible employees receive 12 casual leave days per calendar year.\nCasual leave is intended for personal and urgent requirements.\nEmployees should submit leave requests through the HR system\nand obtain manager approval.",
+          "5. BENEFIT ELIGIBILITY\n\nBenefits depend on employment category and\nthe applicable organizational policy."
+        ],
+        "metrics": {
+          "source_precision_at_k": 0.6667,
+          "source_recall_at_k": 1.0,
+          "section_precision_at_k": 0.3333,
+          "section_recall_at_k": 1.0,
+          "factual_correctness": 0.6667,
+          "answer_semantic_similarity": 0.9002,
+          "faithfulness": 1.0,
+          "context_relevance": 0.3333,
+          "context_precision_at_k": 1.0,
+          "context_embedding_similarity": 0.4314,
+          "retrieval_latency_sec": 0.0193,
+          "generation_latency_sec": 0.5445,
+          "total_latency_sec": 0.5638
+        },
+        "judge_details": {
+          "tp_facts": 1,
+          "fp_facts": 0,
+          "fn_facts": 1,
+          "contradiction_detected": false,
+          "abstention_correct": null,
+          "answer_correctness_reason": "Accurately states coverage amount; omits policy conditions but no contradiction.",
+          "supported_claims": 1,
+          "unsupported_claims": 0,
+          "valid_abstention_claims": 0,
+          "faithfulness_reason": "Answer is fully supported by retrieved context.",
+          "relevant_context_indices": [
+            1
+          ],
+          "context_relevance_reason": "Chunk 1 contains coverage amount."
+        },
+        "judge_error": null
+      }
+    },
+    {
+      "id": 5,
+      "category": "Employee Benefits",
+      "answerable": true,
+      "question": "How much can employees claim for monthly internet reimbursement under the hybrid arrangement, and what must claims include?",
+      "reference_answer": "Eligible employees working under an approved hybrid arrangement can claim internet expenses of up to INR 1,000 per month, and claims must include valid supporting bills.",
+      "relevant_sources": [
+        "Employee_Benefits.txt"
+      ],
+      "relevant_sections": [
+        "2. INTERNET REIMBURSEMENT"
+      ],
+      "expected_source": "Employee_Benefits.txt",
+      "expected_fact": "Eligible employees working under an approved hybrid arrangement can claim internet expenses of up to INR 1,000 per month, and claims must include valid supporting bills.",
+      "basic": {
+        "status": "ok",
+        "error": null,
+        "answer": "Employees can claim **up to INR\u202f1,000 per month** for internet expenses when they are on the approved hybrid arrangement.  \nClaims must include **valid supporting bills** (and be submitted through the designated HR reimbursement process with the required supporting documents).",
+        "sources": [
+          "Employee_Benefits.txt",
+          "Work_From_Home_Policy.txt",
+          "Employee_Benefits.txt"
+        ],
+        "unique_sources": [
+          "Employee_Benefits.txt",
+          "Work_From_Home_Policy.txt",
+          "Employee_Benefits.txt"
+        ],
+        "duplicate_chunks": 0,
+        "source_hit": true,
+        "contexts": [
+          "2. INTERNET REIMBURSEMENT\n\nEligible employees working under the approved\nhybrid arrangement can claim internet expenses\nup to INR 1,000 per month.\n\nClaims must include valid supporting bills.",
+          "TECHNOVA SOLUTIONS\nWORK FROM HOME POLICY\n\n1. HYBRID WORKING ARRANGEMENT\n\nTechNova follows a hybrid working model.\nThe standard arrangement consists of three office\nworking days and two remote working days per week.",
+          "6. REIMBURSEMENT PROCESS\n\nEmployees must submit reimbursement claims\nthrough the designated HR process with\nthe required supporting documents."
+        ],
+        "metrics": {
+          "source_precision_at_k": 0.6667,
+          "source_recall_at_k": 1.0,
+          "section_precision_at_k": 0.3333,
+          "section_recall_at_k": 1.0,
+          "factual_correctness": 1.0,
+          "answer_semantic_similarity": 0.9096,
+          "faithfulness": 1.0,
+          "context_relevance": 0.3333,
+          "context_precision_at_k": 1.0,
+          "context_embedding_similarity": 0.572,
+          "retrieval_latency_sec": 0.0185,
+          "generation_latency_sec": 0.637,
+          "total_latency_sec": 0.6557
+        },
+        "judge_details": {
+          "tp_facts": 2,
+          "fp_facts": 0,
+          "fn_facts": 0,
+          "contradiction_detected": false,
+          "abstention_correct": null,
+          "answer_correctness_reason": "Matches reference answer exactly.",
+          "supported_claims": 3,
+          "unsupported_claims": 0,
+          "valid_abstention_claims": 0,
+          "faithfulness_reason": "All claims are supported by the retrieved contexts.",
+          "relevant_context_indices": [
+            1
+          ],
+          "context_relevance_reason": "Chunk 1 contains the amount and bill requirement needed to answer the question."
+        },
+        "judge_error": null
+      },
+      "hybrid": {
+        "status": "ok",
+        "error": null,
+        "answer": "**Monthly internet reimbursement (hybrid arrangement)**  \n- **Amount:** Up to **INR\u202f1,000** per month.  \n- **Required documentation:** Claims must include **valid supporting bills** (and be submitted through the designated HR process with the required supporting documents).",
+        "sources": [
+          "Employee_Benefits.txt",
+          "Employee_Benefits.txt",
+          "Work_From_Home_Policy.txt"
+        ],
+        "unique_sources": [
+          "Employee_Benefits.txt",
+          "Employee_Benefits.txt",
+          "Work_From_Home_Policy.txt"
+        ],
+        "duplicate_chunks": 0,
+        "source_hit": true,
+        "contexts": [
+          "2. INTERNET REIMBURSEMENT\n\nEligible employees working under the approved\nhybrid arrangement can claim internet expenses\nup to INR 1,000 per month.\n\nClaims must include valid supporting bills.",
+          "6. REIMBURSEMENT PROCESS\n\nEmployees must submit reimbursement claims\nthrough the designated HR process with\nthe required supporting documents.",
+          "TECHNOVA SOLUTIONS\nWORK FROM HOME POLICY\n\n1. HYBRID WORKING ARRANGEMENT\n\nTechNova follows a hybrid working model.\nThe standard arrangement consists of three office\nworking days and two remote working days per week."
+        ],
+        "metrics": {
+          "source_precision_at_k": 0.6667,
+          "source_recall_at_k": 1.0,
+          "section_precision_at_k": 0.3333,
+          "section_recall_at_k": 1.0,
+          "factual_correctness": 1.0,
+          "answer_semantic_similarity": 0.7694,
+          "faithfulness": 1.0,
+          "context_relevance": 0.6667,
+          "context_precision_at_k": 1.0,
+          "context_embedding_similarity": 0.572,
+          "retrieval_latency_sec": 0.0413,
+          "generation_latency_sec": 1.4666,
+          "total_latency_sec": 1.508
+        },
+        "judge_details": {
+          "tp_facts": 2,
+          "fp_facts": 0,
+          "fn_facts": 0,
+          "contradiction_detected": false,
+          "abstention_correct": null,
+          "answer_correctness_reason": "Matches reference answer facts and includes additional supported detail.",
+          "supported_claims": 3,
+          "unsupported_claims": 0,
+          "valid_abstention_claims": 0,
+          "faithfulness_reason": "All claims are supported by retrieved contexts.",
+          "relevant_context_indices": [
+            1,
+            2
+          ],
+          "context_relevance_reason": "Chunks 1 and 2 contain the relevant policy details."
+        },
+        "judge_error": null
+      }
+    },
+    {
+      "id": 6,
+      "category": "Employee Benefits",
+      "answerable": true,
+      "question": "What is the annual learning and certification allowance?",
+      "reference_answer": "Eligible employees can receive an annual learning and certification allowance of INR 10,000 for training or certification relevant to their professional development, subject to approval.",
+      "relevant_sources": [
+        "Employee_Benefits.txt"
+      ],
+      "relevant_sections": [
+        "3. LEARNING AND CERTIFICATION"
+      ],
+      "expected_source": "Employee_Benefits.txt",
+      "expected_fact": "Eligible employees can receive an annual learning and certification allowance of INR 10,000 for training or certification relevant to their professional development, subject to approval.",
+      "basic": {
+        "status": "ok",
+        "error": null,
+        "answer": "The annual learning and certification allowance is **INR\u202f10,000** for eligible employees.",
+        "sources": [
+          "Employee_Benefits.txt",
+          "Employee_Benefits.txt",
+          "Work_From_Home_Policy.txt"
+        ],
+        "unique_sources": [
+          "Employee_Benefits.txt",
+          "Employee_Benefits.txt",
+          "Work_From_Home_Policy.txt"
+        ],
+        "duplicate_chunks": 0,
+        "source_hit": true,
+        "contexts": [
+          "3. LEARNING AND CERTIFICATION\n\nEligible employees can receive an annual learning\nand certification allowance of INR 10,000.\n\nThe training or certification must be relevant\nto the employee's professional development\nand subject to approval.",
+          "2. INTERNET REIMBURSEMENT\n\nEligible employees working under the approved\nhybrid arrangement can claim internet expenses\nup to INR 1,000 per month.\n\nClaims must include valid supporting bills.",
+          "2. ELIGIBILITY\n\nWork-from-home eligibility depends on the employee's\nrole, responsibilities and operational requirements."
+        ],
+        "metrics": {
+          "source_precision_at_k": 0.6667,
+          "source_recall_at_k": 1.0,
+          "section_precision_at_k": 0.3333,
+          "section_recall_at_k": 1.0,
+          "factual_correctness": 0.5,
+          "answer_semantic_similarity": 0.9174,
+          "faithfulness": 1.0,
+          "context_relevance": 0.3333,
+          "context_precision_at_k": 1.0,
+          "context_embedding_similarity": 0.4516,
+          "retrieval_latency_sec": 0.0224,
+          "generation_latency_sec": 4.6218,
+          "total_latency_sec": 4.6443
+        },
+        "judge_details": {
+          "tp_facts": 1,
+          "fp_facts": 0,
+          "fn_facts": 2,
+          "contradiction_detected": false,
+          "abstention_correct": null,
+          "answer_correctness_reason": "Matches the allowance amount stated in the reference answer.",
+          "supported_claims": 1,
+          "unsupported_claims": 0,
+          "valid_abstention_claims": 0,
+          "faithfulness_reason": "The generated answer correctly states the allowance amount, which is directly supported by the retrieved context.",
+          "relevant_context_indices": [
+            1
+          ],
+          "context_relevance_reason": "Chunk 1 contains the allowance amount and related conditions."
+        },
+        "judge_error": null
+      },
+      "hybrid": {
+        "status": "ok",
+        "error": null,
+        "answer": "The annual learning and certification allowance is **INR\u202f10,000** for eligible employees.",
+        "sources": [
+          "Employee_Benefits.txt",
+          "Code_of_Conduct.txt",
+          "Employee_Benefits.txt"
+        ],
+        "unique_sources": [
+          "Employee_Benefits.txt",
+          "Code_of_Conduct.txt",
+          "Employee_Benefits.txt"
+        ],
+        "duplicate_chunks": 0,
+        "source_hit": true,
+        "contexts": [
+          "3. LEARNING AND CERTIFICATION\n\nEligible employees can receive an annual learning\nand certification allowance of INR 10,000.\n\nThe training or certification must be relevant\nto the employee's professional development\nand subject to approval.",
+          "7. EMPLOYEE RESPONSIBILITY\n\nEvery employee is responsible for understanding\nand following the organization's code of conduct.",
+          "2. INTERNET REIMBURSEMENT\n\nEligible employees working under the approved\nhybrid arrangement can claim internet expenses\nup to INR 1,000 per month.\n\nClaims must include valid supporting bills."
+        ],
+        "metrics": {
+          "source_precision_at_k": 0.6667,
+          "source_recall_at_k": 1.0,
+          "section_precision_at_k": 0.3333,
+          "section_recall_at_k": 1.0,
+          "factual_correctness": 0.5,
+          "answer_semantic_similarity": 0.9174,
+          "faithfulness": 1.0,
+          "context_relevance": 0.3333,
+          "context_precision_at_k": 1.0,
+          "context_embedding_similarity": 0.4215,
+          "retrieval_latency_sec": 0.0189,
+          "generation_latency_sec": 6.5904,
+          "total_latency_sec": 6.6094
+        },
+        "judge_details": {
+          "tp_facts": 1,
+          "fp_facts": 0,
+          "fn_facts": 2,
+          "contradiction_detected": false,
+          "abstention_correct": null,
+          "answer_correctness_reason": "Matches the allowance amount but omits relevance and approval details.",
+          "supported_claims": 1,
+          "unsupported_claims": 0,
+          "valid_abstention_claims": 0,
+          "faithfulness_reason": "Answer is fully supported by the retrieved context and contains no hallucinated or contradictory information.",
+          "relevant_context_indices": [
+            1
+          ],
+          "context_relevance_reason": "Chunk 1 directly states the allowance amount and eligibility."
+        },
+        "judge_error": null
+      }
+    },
+    {
+      "id": 7,
+      "category": "Leave Policy",
+      "answerable": true,
+      "question": "How many weeks of maternity leave are eligible employees entitled to?",
+      "reference_answer": "Eligible employees are entitled to 26 weeks of maternity leave, subject to applicable eligibility requirements and governing employment regulations.",
+      "relevant_sources": [
+        "Leave_Policy.txt"
+      ],
+      "relevant_sections": [
+        "4. MATERNITY LEAVE"
+      ],
+      "expected_source": "Leave_Policy.txt",
+      "expected_fact": "Eligible employees are entitled to 26 weeks of maternity leave, subject to applicable eligibility requirements and governing employment regulations.",
+      "basic": {
+        "status": "ok",
+        "error": null,
+        "answer": "Eligible employees are entitled to **26 weeks of maternity leave**.",
+        "sources": [
+          "Leave_Policy.txt",
+          "Leave_Policy.txt",
+          "Leave_Policy.txt"
+        ],
+        "unique_sources": [
+          "Leave_Policy.txt",
+          "Leave_Policy.txt",
+          "Leave_Policy.txt"
+        ],
+        "duplicate_chunks": 0,
+        "source_hit": true,
+        "contexts": [
+          "4. MATERNITY LEAVE\n\nEligible employees are entitled to maternity leave of\n26 weeks, subject to applicable eligibility requirements\nand governing employment regulations.",
+          "5. PATERNITY LEAVE\n\nEligible employees receive 10 working days of paternity leave.\nEmployees should coordinate leave dates with their manager.",
+          "2. SICK LEAVE\n\nEligible employees receive 10 sick leave days per calendar year.\nEmployees should inform their reporting manager when unable\nto attend work due to illness.\n\nFor extended medical absence, supporting medical documents\nmay be requested by HR."
+        ],
+        "metrics": {
+          "source_precision_at_k": 1.0,
+          "source_recall_at_k": 1.0,
+          "section_precision_at_k": 0.3333,
+          "section_recall_at_k": 1.0,
+          "factual_correctness": 1.0,
+          "answer_semantic_similarity": 0.9223,
+          "faithfulness": 1.0,
+          "context_relevance": 0.3333,
+          "context_precision_at_k": 1.0,
+          "context_embedding_similarity": 0.6337,
+          "retrieval_latency_sec": 0.0241,
+          "generation_latency_sec": 0.4971,
+          "total_latency_sec": 0.5213
+        },
+        "judge_details": {
+          "tp_facts": 1,
+          "fp_facts": 0,
+          "fn_facts": 0,
+          "contradiction_detected": false,
+          "abstention_correct": null,
+          "answer_correctness_reason": "Matches reference answer exactly.",
+          "supported_claims": 1,
+          "unsupported_claims": 0,
+          "valid_abstention_claims": 0,
+          "faithfulness_reason": "Generated answer is fully supported by retrieved context 1.",
+          "relevant_context_indices": [
+            1
+          ],
+          "context_relevance_reason": "Chunk 1 contains the exact maternity leave duration information."
+        },
+        "judge_error": null
+      },
+      "hybrid": {
+        "status": "ok",
+        "error": null,
+        "answer": "Eligible employees are entitled to **26 weeks** of maternity leave.",
+        "sources": [
+          "Leave_Policy.txt",
+          "Leave_Policy.txt",
+          "Leave_Policy.txt"
+        ],
+        "unique_sources": [
+          "Leave_Policy.txt",
+          "Leave_Policy.txt",
+          "Leave_Policy.txt"
+        ],
+        "duplicate_chunks": 0,
+        "source_hit": true,
+        "contexts": [
+          "4. MATERNITY LEAVE\n\nEligible employees are entitled to maternity leave of\n26 weeks, subject to applicable eligibility requirements\nand governing employment regulations.",
+          "5. PATERNITY LEAVE\n\nEligible employees receive 10 working days of paternity leave.\nEmployees should coordinate leave dates with their manager.",
+          "TECHNOVA SOLUTIONS\nLEAVE POLICY\n\n1. CASUAL LEAVE\n\nEligible employees receive 12 casual leave days per calendar year.\nCasual leave is intended for personal and urgent requirements.\nEmployees should submit leave requests through the HR system\nand obtain manager approval."
+        ],
+        "metrics": {
+          "source_precision_at_k": 1.0,
+          "source_recall_at_k": 1.0,
+          "section_precision_at_k": 0.3333,
+          "section_recall_at_k": 1.0,
+          "factual_correctness": 1.0,
+          "answer_semantic_similarity": 0.9366,
+          "faithfulness": 1.0,
+          "context_relevance": 0.3333,
+          "context_precision_at_k": 1.0,
+          "context_embedding_similarity": 0.5795,
+          "retrieval_latency_sec": 0.0266,
+          "generation_latency_sec": 0.5343,
+          "total_latency_sec": 0.561
+        },
+        "judge_details": {
+          "tp_facts": 1,
+          "fp_facts": 0,
+          "fn_facts": 0,
+          "contradiction_detected": false,
+          "abstention_correct": null,
+          "answer_correctness_reason": "Matches reference answer exactly.",
+          "supported_claims": 1,
+          "unsupported_claims": 0,
+          "valid_abstention_claims": 0,
+          "faithfulness_reason": "Claim is directly supported by retrieved context.",
+          "relevant_context_indices": [
+            1
+          ],
+          "context_relevance_reason": "Chunk 1 contains the maternity leave duration."
+        },
+        "judge_error": null
+      }
+    },
+    {
+      "id": 8,
+      "category": "Hybrid Work",
+      "answerable": true,
+      "question": "What is the standard hybrid working schedule for office and remote days?",
+      "reference_answer": "TechNova's standard hybrid working arrangement consists of three office working days and two remote working days per week.",
+      "relevant_sources": [
+        "Work_From_Home_Policy.txt",
+        "Employee_Handbook.txt"
+      ],
+      "relevant_sections": [
+        "1. HYBRID WORKING ARRANGEMENT",
+        "5. WORKING MODEL"
+      ],
+      "expected_source": "Work_From_Home_Policy.txt",
+      "expected_fact": "TechNova's standard hybrid working arrangement consists of three office working days and two remote working days per week.",
+      "basic": {
+        "status": "ok",
+        "error": null,
+        "answer": "The standard hybrid schedule is **three office days and two remote days per week**.  \nThis applies to eligible roles and requires manager approval.",
+        "sources": [
+          "Work_From_Home_Policy.txt",
+          "Employee_Handbook.txt",
+          "Work_From_Home_Policy.txt"
+        ],
+        "unique_sources": [
+          "Work_From_Home_Policy.txt",
+          "Employee_Handbook.txt",
+          "Work_From_Home_Policy.txt"
+        ],
+        "duplicate_chunks": 0,
+        "source_hit": true,
+        "contexts": [
+          "TECHNOVA SOLUTIONS\nWORK FROM HOME POLICY\n\n1. HYBRID WORKING ARRANGEMENT\n\nTechNova follows a hybrid working model.\nThe standard arrangement consists of three office\nworking days and two remote working days per week.",
+          "5. WORKING MODEL\n\nTechNova follows a hybrid working arrangement.\nEmployees are generally required to work three days\nfrom the office and two days remotely each week,\nsubject to role eligibility and manager approval.",
+          "4. AVAILABILITY\n\nEmployees working remotely must remain reachable\nduring their scheduled working hours.\n\nEmployees must attend scheduled meetings and\ncomplete assigned responsibilities."
+        ],
+        "metrics": {
+          "source_precision_at_k": 1.0,
+          "source_recall_at_k": 1.0,
+          "section_precision_at_k": 0.6667,
+          "section_recall_at_k": 1.0,
+          "factual_correctness": 0.6667,
+          "answer_semantic_similarity": 0.724,
+          "faithfulness": 0.5,
+          "context_relevance": 0.6667,
+          "context_precision_at_k": 1.0,
+          "context_embedding_similarity": 0.575,
+          "retrieval_latency_sec": 0.0254,
+          "generation_latency_sec": 2.5215,
+          "total_latency_sec": 2.547
+        },
+        "judge_details": {
+          "tp_facts": 1,
+          "fp_facts": 1,
+          "fn_facts": 0,
+          "contradiction_detected": false,
+          "abstention_correct": null,
+          "answer_correctness_reason": "Accurate schedule, extraneous unsupported details",
+          "supported_claims": 1,
+          "unsupported_claims": 1,
+          "valid_abstention_claims": 0,
+          "faithfulness_reason": "Schedule claim supported by chunks 1 and 2; eligibility/manager approval claim unsupported",
+          "relevant_context_indices": [
+            1,
+            2
+          ],
+          "context_relevance_reason": "Chunks 1 and 2 contain the hybrid schedule details"
+        },
+        "judge_error": null
+      },
+      "hybrid": {
+        "status": "ok",
+        "error": null,
+        "answer": "The standard hybrid schedule is **three office days and two remote days each week**.  \nThis applies to eligible roles and requires manager approval.",
+        "sources": [
+          "Work_From_Home_Policy.txt",
+          "Employee_Handbook.txt",
+          "Attendance_Policy.txt"
+        ],
+        "unique_sources": [
+          "Work_From_Home_Policy.txt",
+          "Employee_Handbook.txt",
+          "Attendance_Policy.txt"
+        ],
+        "duplicate_chunks": 0,
+        "source_hit": true,
+        "contexts": [
+          "TECHNOVA SOLUTIONS\nWORK FROM HOME POLICY\n\n1. HYBRID WORKING ARRANGEMENT\n\nTechNova follows a hybrid working model.\nThe standard arrangement consists of three office\nworking days and two remote working days per week.",
+          "5. WORKING MODEL\n\nTechNova follows a hybrid working arrangement.\nEmployees are generally required to work three days\nfrom the office and two days remotely each week,\nsubject to role eligibility and manager approval.",
+          "TECHNOVA SOLUTIONS\nATTENDANCE POLICY\n\n1. STANDARD WORKING HOURS\n\nThe standard working schedule is Monday to Friday,\nfrom 9:00 AM to 6:00 PM.\n\nEmployees are expected to complete their scheduled\nworking hours."
+        ],
+        "metrics": {
+          "source_precision_at_k": 0.6667,
+          "source_recall_at_k": 1.0,
+          "section_precision_at_k": 0.6667,
+          "section_recall_at_k": 1.0,
+          "factual_correctness": 1.0,
+          "answer_semantic_similarity": 0.7235,
+          "faithfulness": 1.0,
+          "context_relevance": 0.6667,
+          "context_precision_at_k": 1.0,
+          "context_embedding_similarity": 0.5723,
+          "retrieval_latency_sec": 0.0218,
+          "generation_latency_sec": 7.6697,
+          "total_latency_sec": 7.6916
+        },
+        "judge_details": {
+          "tp_facts": 1,
+          "fp_facts": 0,
+          "fn_facts": 0,
+          "contradiction_detected": false,
+          "abstention_correct": null,
+          "answer_correctness_reason": "The generated answer accurately states the hybrid schedule from the reference answer.",
+          "supported_claims": 2,
+          "unsupported_claims": 0,
+          "valid_abstention_claims": 0,
+          "faithfulness_reason": "All claims in the generated answer are supported by the retrieved contexts.",
+          "relevant_context_indices": [
+            1,
+            2
+          ],
+          "context_relevance_reason": "Chunks 1 and 2 contain the hybrid schedule and eligibility/approval details relevant to the question."
+        },
+        "judge_error": null
+      }
+    },
+    {
+      "id": 9,
+      "category": "Security & Conduct",
+      "answerable": true,
+      "question": "Are employees allowed to share company credentials or disclose confidential data?",
+      "reference_answer": "No. Company credentials must not be shared, and confidential company, customer, or business information must not be disclosed to unauthorized individuals or shared through unauthorized channels.",
+      "relevant_sources": [
+        "Code_of_Conduct.txt",
+        "Work_From_Home_Policy.txt"
+      ],
+      "relevant_sections": [
+        "3. CONFIDENTIALITY",
+        "4. INFORMATION SECURITY",
+        "5. DATA SECURITY"
+      ],
+      "expected_source": "Code_of_Conduct.txt",
+      "expected_fact": "No. Company credentials must not be shared, and confidential company, customer, or business information must not be disclosed to unauthorized individuals or shared through unauthorized channels.",
+      "basic": {
+        "status": "ok",
+        "error": null,
+        "answer": "**Answer**\n\nNo.  \n- **Company credentials** must **not** be shared (Code of Conduct \u2013 Information Security).  \n- **Confidential data** (company, customer, or business information) must **not** be disclosed to unauthorized individuals or shared through unauthorized channels (Code of Conduct \u2013 Confidentiality and Work\u2011From\u2011Home \u2013 Data Security).  \n\nEmployees must protect all confidential information and use only approved devices and systems.",
+        "sources": [
+          "Code_of_Conduct.txt",
+          "Work_From_Home_Policy.txt",
+          "Code_of_Conduct.txt"
+        ],
+        "unique_sources": [
+          "Code_of_Conduct.txt",
+          "Work_From_Home_Policy.txt",
+          "Code_of_Conduct.txt"
+        ],
+        "duplicate_chunks": 0,
+        "source_hit": true,
+        "contexts": [
+          "3. CONFIDENTIALITY\n\nEmployees must protect confidential company\ninformation, customer information and business data.\n\nConfidential information must not be disclosed\nto unauthorized individuals.",
+          "5. DATA SECURITY\n\nEmployees must use approved devices and secure\ncompany systems while working remotely.\n\nConfidential company information must not be\nshared through unauthorized channels.",
+          "4. INFORMATION SECURITY\n\nEmployees must follow organizational security\nguidelines and use approved software and devices.\n\nCompany credentials must not be shared."
+        ],
+        "metrics": {
+          "source_precision_at_k": 1.0,
+          "source_recall_at_k": 1.0,
+          "section_precision_at_k": 1.0,
+          "section_recall_at_k": 1.0,
+          "factual_correctness": null,
+          "answer_semantic_similarity": 0.8709,
+          "faithfulness": null,
+          "context_relevance": null,
+          "context_precision_at_k": null,
+          "context_embedding_similarity": 0.6766,
+          "retrieval_latency_sec": 0.0203,
+          "generation_latency_sec": 0.5888,
+          "total_latency_sec": 0.6092
+        },
+        "judge_details": null,
+        "judge_error": "Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kr63vk86evsawttk6h67qg09` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198059, Requested 2513. Please try again in 4m7.104s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+      },
+      "hybrid": {
+        "status": "ok",
+        "error": null,
+        "answer": "**Answer**\n\nNo.  \nEmployees are required to **protect confidential company information** and **must not disclose it to unauthorized individuals or through unauthorized channels**. This applies to all company credentials and any confidential data, whether accessed on approved devices or while working remotely.",
+        "sources": [
+          "Code_of_Conduct.txt",
+          "Work_From_Home_Policy.txt",
+          "Code_of_Conduct.txt"
+        ],
+        "unique_sources": [
+          "Code_of_Conduct.txt",
+          "Work_From_Home_Policy.txt",
+          "Code_of_Conduct.txt"
+        ],
+        "duplicate_chunks": 0,
+        "source_hit": true,
+        "contexts": [
+          "3. CONFIDENTIALITY\n\nEmployees must protect confidential company\ninformation, customer information and business data.\n\nConfidential information must not be disclosed\nto unauthorized individuals.",
+          "5. DATA SECURITY\n\nEmployees must use approved devices and secure\ncompany systems while working remotely.\n\nConfidential company information must not be\nshared through unauthorized channels.",
+          "5. CONFLICT OF INTEREST\n\nEmployees must disclose potential conflicts\nof interest to their reporting manager or HR."
+        ],
+        "metrics": {
+          "source_precision_at_k": 1.0,
+          "source_recall_at_k": 1.0,
+          "section_precision_at_k": 0.6667,
+          "section_recall_at_k": 0.6667,
+          "factual_correctness": 1.0,
+          "answer_semantic_similarity": 0.7745,
+          "faithfulness": 0.75,
+          "context_relevance": 0.6667,
+          "context_precision_at_k": 1.0,
+          "context_embedding_similarity": 0.6086,
+          "retrieval_latency_sec": 0.0268,
+          "generation_latency_sec": 0.7709,
+          "total_latency_sec": 0.7978
+        },
+        "judge_details": {
+          "tp_facts": 4,
+          "fp_facts": 0,
+          "fn_facts": 0,
+          "contradiction_detected": false,
+          "abstention_correct": null,
+          "answer_correctness_reason": "All reference facts are present and correct.",
+          "supported_claims": 3,
+          "unsupported_claims": 1,
+          "valid_abstention_claims": 0,
+          "faithfulness_reason": "Generated claims about protecting confidential info, disallowing disclosure to unauthorized individuals and channels are supported by the contexts; the claim about all company credentials is not directly supported by the retrieved chunks.",
+          "relevant_context_indices": [
+            1,
+            2
+          ],
+          "context_relevance_reason": "Chunks 1 and 2 contain confidentiality and data\u2011security rules directly addressing credential sharing and disclosure of confidential data."
+        },
+        "judge_error": null
+      }
+    },
+    {
+      "id": 10,
+      "category": "Company Overview",
+      "answerable": true,
+      "question": "What employee categories does TechNova Solutions employ and how many employees does it have?",
+      "reference_answer": "TechNova Solutions employs full-time and contractual employees and has approximately 500 employees.",
+      "relevant_sources": [
+        "Employee_Handbook.txt"
+      ],
+      "relevant_sections": [
+        "1. ORGANIZATION OVERVIEW",
+        "2. EMPLOYEE CATEGORIES"
+      ],
+      "expected_source": "Employee_Handbook.txt",
+      "expected_fact": "TechNova Solutions employs full-time and contractual employees and has approximately 500 employees.",
+      "basic": {
+        "status": "partial_error",
+        "error": "Generation failed: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kr63vk86evsawttk6h67qg09` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199975, Requested 1599. Please try again in 11m19.968s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+        "answer": null,
+        "sources": [
+          "Employee_Handbook.txt",
+          "Employee_Benefits.txt",
+          "Work_From_Home_Policy.txt"
+        ],
+        "unique_sources": [
+          "Employee_Handbook.txt",
+          "Employee_Benefits.txt",
+          "Work_From_Home_Policy.txt"
+        ],
+        "duplicate_chunks": 0,
+        "source_hit": true,
+        "contexts": [
+          "TECHNOVA SOLUTIONS\nEMPLOYEE HANDBOOK\n\n1. ORGANIZATION OVERVIEW\n\nTechNova Solutions is a fictional IT services and consulting\norganization with approximately 500 employees.\n\nThe company operates from Monday to Friday.\nStandard working hours are 9:00 AM to 6:00 PM.",
+          "TECHNOVA SOLUTIONS\nEMPLOYEE BENEFITS POLICY\n\n1. GROUP HEALTH INSURANCE\n\nEligible employees receive group health insurance\ncoverage of up to INR 5,00,000.\n\nCoverage is subject to the terms, conditions\nand exclusions of the insurance policy.",
+          "TECHNOVA SOLUTIONS\nWORK FROM HOME POLICY\n\n1. HYBRID WORKING ARRANGEMENT\n\nTechNova follows a hybrid working model.\nThe standard arrangement consists of three office\nworking days and two remote working days per week."
+        ],
+        "metrics": {
+          "source_precision_at_k": 0.3333,
+          "source_recall_at_k": 1.0,
+          "section_precision_at_k": 0.3333,
+          "section_recall_at_k": 0.5,
+          "factual_correctness": null,
+          "answer_semantic_similarity": null,
+          "faithfulness": null,
+          "context_relevance": null,
+          "context_precision_at_k": null,
+          "context_embedding_similarity": 0.6733,
+          "retrieval_latency_sec": 0.0188,
+          "generation_latency_sec": null,
+          "total_latency_sec": 9.1721
+        },
+        "judge_details": null,
+        "judge_error": "Generation failed: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kr63vk86evsawttk6h67qg09` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199975, Requested 1599. Please try again in 11m19.968s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+      },
+      "hybrid": {
+        "status": "partial_error",
+        "error": "Generation failed: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kr63vk86evsawttk6h67qg09` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199950, Requested 1398. Please try again in 9m42.336s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+        "answer": null,
+        "sources": [
+          "Employee_Handbook.txt",
+          "Employee_Handbook.txt",
+          "Employee_Benefits.txt"
+        ],
+        "unique_sources": [
+          "Employee_Handbook.txt",
+          "Employee_Handbook.txt",
+          "Employee_Benefits.txt"
+        ],
+        "duplicate_chunks": 0,
+        "source_hit": true,
+        "contexts": [
+          "TECHNOVA SOLUTIONS\nEMPLOYEE HANDBOOK\n\n1. ORGANIZATION OVERVIEW\n\nTechNova Solutions is a fictional IT services and consulting\norganization with approximately 500 employees.\n\nThe company operates from Monday to Friday.\nStandard working hours are 9:00 AM to 6:00 PM.",
+          "2. EMPLOYEE CATEGORIES\n\nThe organization employs full-time and contractual employees.\nEmployee benefits and policy eligibility depend on the\nemployment category and applicable policy provisions.",
+          "TECHNOVA SOLUTIONS\nEMPLOYEE BENEFITS POLICY\n\n1. GROUP HEALTH INSURANCE\n\nEligible employees receive group health insurance\ncoverage of up to INR 5,00,000.\n\nCoverage is subject to the terms, conditions\nand exclusions of the insurance policy."
+        ],
+        "metrics": {
+          "source_precision_at_k": 0.6667,
+          "source_recall_at_k": 1.0,
+          "section_precision_at_k": 0.6667,
+          "section_recall_at_k": 1.0,
+          "factual_correctness": null,
+          "answer_semantic_similarity": null,
+          "faithfulness": null,
+          "context_relevance": null,
+          "context_precision_at_k": null,
+          "context_embedding_similarity": 0.6221,
+          "retrieval_latency_sec": 0.0248,
+          "generation_latency_sec": null,
+          "total_latency_sec": 9.1695
+        },
+        "judge_details": null,
+        "judge_error": "Generation failed: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kr63vk86evsawttk6h67qg09` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199950, Requested 1398. Please try again in 9m42.336s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+      }
+    },
+    {
+      "id": 11,
+      "category": "Attendance Policy",
+      "answerable": true,
+      "question": "What are TechNova Solutions' standard working days and hours, and what is required for overtime?",
+      "reference_answer": "The standard working schedule is Monday to Friday from 9:00 AM to 6:00 PM. Overtime work requires prior approval from the reporting manager and must be recorded according to attendance procedures.",
+      "relevant_sources": [
+        "Attendance_Policy.txt",
+        "Employee_Handbook.txt"
+      ],
+      "relevant_sections": [
+        "1. STANDARD WORKING HOURS",
+        "1. ORGANIZATION OVERVIEW",
+        "5. OVERTIME"
+      ],
+      "expected_source": "Attendance_Policy.txt",
+      "expected_fact": "The standard working schedule is Monday to Friday from 9:00 AM to 6:00 PM. Overtime work requires prior approval from the reporting manager and must be recorded according to attendance procedures.",
+      "basic": {
+        "status": "partial_error",
+        "error": "Generation failed: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kr63vk86evsawttk6h67qg09` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199925, Requested 1414. Please try again in 9m38.448s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+        "answer": null,
+        "sources": [
+          "Attendance_Policy.txt",
+          "Employee_Handbook.txt",
+          "Work_From_Home_Policy.txt"
+        ],
+        "unique_sources": [
+          "Attendance_Policy.txt",
+          "Employee_Handbook.txt",
+          "Work_From_Home_Policy.txt"
+        ],
+        "duplicate_chunks": 0,
+        "source_hit": true,
+        "contexts": [
+          "TECHNOVA SOLUTIONS\nATTENDANCE POLICY\n\n1. STANDARD WORKING HOURS\n\nThe standard working schedule is Monday to Friday,\nfrom 9:00 AM to 6:00 PM.\n\nEmployees are expected to complete their scheduled\nworking hours.",
+          "TECHNOVA SOLUTIONS\nEMPLOYEE HANDBOOK\n\n1. ORGANIZATION OVERVIEW\n\nTechNova Solutions is a fictional IT services and consulting\norganization with approximately 500 employees.\n\nThe company operates from Monday to Friday.\nStandard working hours are 9:00 AM to 6:00 PM.",
+          "TECHNOVA SOLUTIONS\nWORK FROM HOME POLICY\n\n1. HYBRID WORKING ARRANGEMENT\n\nTechNova follows a hybrid working model.\nThe standard arrangement consists of three office\nworking days and two remote working days per week."
+        ],
+        "metrics": {
+          "source_precision_at_k": 0.6667,
+          "source_recall_at_k": 1.0,
+          "section_precision_at_k": 0.6667,
+          "section_recall_at_k": 0.6667,
+          "factual_correctness": null,
+          "answer_semantic_similarity": null,
+          "faithfulness": null,
+          "context_relevance": null,
+          "context_precision_at_k": null,
+          "context_embedding_similarity": 0.6745,
+          "retrieval_latency_sec": 0.0269,
+          "generation_latency_sec": null,
+          "total_latency_sec": 9.1883
+        },
+        "judge_details": null,
+        "judge_error": "Generation failed: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kr63vk86evsawttk6h67qg09` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199925, Requested 1414. Please try again in 9m38.448s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+      },
+      "hybrid": {
+        "status": "partial_error",
+        "error": "Generation failed: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kr63vk86evsawttk6h67qg09` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199900, Requested 1414. Please try again in 9m27.648s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+        "answer": null,
+        "sources": [
+          "Attendance_Policy.txt",
+          "Employee_Handbook.txt",
+          "Work_From_Home_Policy.txt"
+        ],
+        "unique_sources": [
+          "Attendance_Policy.txt",
+          "Employee_Handbook.txt",
+          "Work_From_Home_Policy.txt"
+        ],
+        "duplicate_chunks": 0,
+        "source_hit": true,
+        "contexts": [
+          "TECHNOVA SOLUTIONS\nATTENDANCE POLICY\n\n1. STANDARD WORKING HOURS\n\nThe standard working schedule is Monday to Friday,\nfrom 9:00 AM to 6:00 PM.\n\nEmployees are expected to complete their scheduled\nworking hours.",
+          "TECHNOVA SOLUTIONS\nEMPLOYEE HANDBOOK\n\n1. ORGANIZATION OVERVIEW\n\nTechNova Solutions is a fictional IT services and consulting\norganization with approximately 500 employees.\n\nThe company operates from Monday to Friday.\nStandard working hours are 9:00 AM to 6:00 PM.",
+          "TECHNOVA SOLUTIONS\nWORK FROM HOME POLICY\n\n1. HYBRID WORKING ARRANGEMENT\n\nTechNova follows a hybrid working model.\nThe standard arrangement consists of three office\nworking days and two remote working days per week."
+        ],
+        "metrics": {
+          "source_precision_at_k": 0.6667,
+          "source_recall_at_k": 1.0,
+          "section_precision_at_k": 0.6667,
+          "section_recall_at_k": 0.6667,
+          "factual_correctness": null,
+          "answer_semantic_similarity": null,
+          "faithfulness": null,
+          "context_relevance": null,
+          "context_precision_at_k": null,
+          "context_embedding_similarity": 0.6745,
+          "retrieval_latency_sec": 0.0241,
+          "generation_latency_sec": null,
+          "total_latency_sec": 9.1841
+        },
+        "judge_details": null,
+        "judge_error": "Generation failed: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kr63vk86evsawttk6h67qg09` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199900, Requested 1414. Please try again in 9m27.648s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+      }
+    },
+    {
+      "id": 12,
+      "category": "Leave Policy",
+      "answerable": true,
+      "question": "How many days of sick leave and paternity leave do eligible employees receive, and what may HR request for extended illness?",
+      "reference_answer": "Eligible employees receive 10 sick leave days per calendar year and 10 working days of paternity leave. For extended medical absence, HR may request supporting medical documents.",
+      "relevant_sources": [
+        "Leave_Policy.txt"
+      ],
+      "relevant_sections": [
+        "2. SICK LEAVE",
+        "5. PATERNITY LEAVE"
+      ],
+      "expected_source": "Leave_Policy.txt",
+      "expected_fact": "Eligible employees receive 10 sick leave days per calendar year and 10 working days of paternity leave. For extended medical absence, HR may request supporting medical documents.",
+      "basic": {
+        "status": "partial_error",
+        "error": "Generation failed: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kr63vk86evsawttk6h67qg09` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199876, Requested 1552. Please try again in 10m16.896s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+        "answer": null,
+        "sources": [
+          "Leave_Policy.txt",
+          "Leave_Policy.txt",
+          "Leave_Policy.txt"
+        ],
+        "unique_sources": [
+          "Leave_Policy.txt",
+          "Leave_Policy.txt",
+          "Leave_Policy.txt"
+        ],
+        "duplicate_chunks": 0,
+        "source_hit": true,
+        "contexts": [
+          "2. SICK LEAVE\n\nEligible employees receive 10 sick leave days per calendar year.\nEmployees should inform their reporting manager when unable\nto attend work due to illness.\n\nFor extended medical absence, supporting medical documents\nmay be requested by HR.",
+          "5. PATERNITY LEAVE\n\nEligible employees receive 10 working days of paternity leave.\nEmployees should coordinate leave dates with their manager.",
+          "4. MATERNITY LEAVE\n\nEligible employees are entitled to maternity leave of\n26 weeks, subject to applicable eligibility requirements\nand governing employment regulations."
+        ],
+        "metrics": {
+          "source_precision_at_k": 1.0,
+          "source_recall_at_k": 1.0,
+          "section_precision_at_k": 0.6667,
+          "section_recall_at_k": 1.0,
+          "factual_correctness": null,
+          "answer_semantic_similarity": null,
+          "faithfulness": null,
+          "context_relevance": null,
+          "context_precision_at_k": null,
+          "context_embedding_similarity": 0.6076,
+          "retrieval_latency_sec": 0.0236,
+          "generation_latency_sec": null,
+          "total_latency_sec": 9.1688
+        },
+        "judge_details": null,
+        "judge_error": "Generation failed: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kr63vk86evsawttk6h67qg09` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199876, Requested 1552. Please try again in 10m16.896s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+      },
+      "hybrid": {
+        "status": "partial_error",
+        "error": "Generation failed: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kr63vk86evsawttk6h67qg09` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199848, Requested 1391. Please try again in 8m55.248s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+        "answer": null,
+        "sources": [
+          "Leave_Policy.txt",
+          "Leave_Policy.txt",
+          "Leave_Policy.txt"
+        ],
+        "unique_sources": [
+          "Leave_Policy.txt",
+          "Leave_Policy.txt",
+          "Leave_Policy.txt"
+        ],
+        "duplicate_chunks": 0,
+        "source_hit": true,
+        "contexts": [
+          "2. SICK LEAVE\n\nEligible employees receive 10 sick leave days per calendar year.\nEmployees should inform their reporting manager when unable\nto attend work due to illness.\n\nFor extended medical absence, supporting medical documents\nmay be requested by HR.",
+          "5. PATERNITY LEAVE\n\nEligible employees receive 10 working days of paternity leave.\nEmployees should coordinate leave dates with their manager.",
+          "TECHNOVA SOLUTIONS\nLEAVE POLICY\n\n1. CASUAL LEAVE\n\nEligible employees receive 12 casual leave days per calendar year.\nCasual leave is intended for personal and urgent requirements.\nEmployees should submit leave requests through the HR system\nand obtain manager approval."
+        ],
+        "metrics": {
+          "source_precision_at_k": 1.0,
+          "source_recall_at_k": 1.0,
+          "section_precision_at_k": 0.6667,
+          "section_recall_at_k": 1.0,
+          "factual_correctness": null,
+          "answer_semantic_similarity": null,
+          "faithfulness": null,
+          "context_relevance": null,
+          "context_precision_at_k": null,
+          "context_embedding_similarity": 0.5529,
+          "retrieval_latency_sec": 0.0299,
+          "generation_latency_sec": null,
+          "total_latency_sec": 10.2565
+        },
+        "judge_details": null,
+        "judge_error": "Generation failed: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kr63vk86evsawttk6h67qg09` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199848, Requested 1391. Please try again in 8m55.248s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+      }
+    },
+    {
+      "id": 13,
+      "category": "Out of Scope",
+      "answerable": false,
+      "question": "What is TechNova Solutions' international travel allowance or relocation bonus policy?",
+      "reference_answer": "This information is not available in the provided TechNova Solutions HR policy documents.",
+      "relevant_sources": [],
+      "relevant_sections": [],
+      "expected_source": null,
+      "expected_fact": "This information is not available in the provided TechNova Solutions HR policy documents.",
+      "basic": {
+        "status": "partial_error",
+        "error": "Generation failed: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kr63vk86evsawttk6h67qg09` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199824, Requested 1406. Please try again in 8m51.36s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+        "answer": null,
+        "sources": [
+          "Employee_Benefits.txt",
+          "Leave_Policy.txt",
+          "Work_From_Home_Policy.txt"
+        ],
+        "unique_sources": [
+          "Employee_Benefits.txt",
+          "Leave_Policy.txt",
+          "Work_From_Home_Policy.txt"
+        ],
+        "duplicate_chunks": 0,
+        "source_hit": null,
+        "contexts": [
+          "TECHNOVA SOLUTIONS\nEMPLOYEE BENEFITS POLICY\n\n1. GROUP HEALTH INSURANCE\n\nEligible employees receive group health insurance\ncoverage of up to INR 5,00,000.\n\nCoverage is subject to the terms, conditions\nand exclusions of the insurance policy.",
+          "TECHNOVA SOLUTIONS\nLEAVE POLICY\n\n1. CASUAL LEAVE\n\nEligible employees receive 12 casual leave days per calendar year.\nCasual leave is intended for personal and urgent requirements.\nEmployees should submit leave requests through the HR system\nand obtain manager approval.",
+          "TECHNOVA SOLUTIONS\nWORK FROM HOME POLICY\n\n1. HYBRID WORKING ARRANGEMENT\n\nTechNova follows a hybrid working model.\nThe standard arrangement consists of three office\nworking days and two remote working days per week."
+        ],
+        "metrics": {
+          "source_precision_at_k": null,
+          "source_recall_at_k": null,
+          "section_precision_at_k": null,
+          "section_recall_at_k": null,
+          "factual_correctness": null,
+          "answer_semantic_similarity": null,
+          "faithfulness": null,
+          "context_relevance": null,
+          "context_precision_at_k": null,
+          "context_embedding_similarity": 0.4225,
+          "retrieval_latency_sec": 0.0196,
+          "generation_latency_sec": null,
+          "total_latency_sec": 9.1472
+        },
+        "judge_details": null,
+        "judge_error": "Generation failed: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kr63vk86evsawttk6h67qg09` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199824, Requested 1406. Please try again in 8m51.36s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+      },
+      "hybrid": {
+        "status": "partial_error",
+        "error": "Generation failed: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kr63vk86evsawttk6h67qg09` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199799, Requested 1406. Please try again in 8m40.559999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}",
+        "answer": null,
+        "sources": [
+          "Employee_Benefits.txt",
+          "Attendance_Policy.txt",
+          "Leave_Policy.txt"
+        ],
+        "unique_sources": [
+          "Employee_Benefits.txt",
+          "Attendance_Policy.txt",
+          "Leave_Policy.txt"
+        ],
+        "duplicate_chunks": 0,
+        "source_hit": null,
+        "contexts": [
+          "TECHNOVA SOLUTIONS\nEMPLOYEE BENEFITS POLICY\n\n1. GROUP HEALTH INSURANCE\n\nEligible employees receive group health insurance\ncoverage of up to INR 5,00,000.\n\nCoverage is subject to the terms, conditions\nand exclusions of the insurance policy.",
+          "TECHNOVA SOLUTIONS\nATTENDANCE POLICY\n\n1. STANDARD WORKING HOURS\n\nThe standard working schedule is Monday to Friday,\nfrom 9:00 AM to 6:00 PM.\n\nEmployees are expected to complete their scheduled\nworking hours.",
+          "TECHNOVA SOLUTIONS\nLEAVE POLICY\n\n1. CASUAL LEAVE\n\nEligible employees receive 12 casual leave days per calendar year.\nCasual leave is intended for personal and urgent requirements.\nEmployees should submit leave requests through the HR system\nand obtain manager approval."
+        ],
+        "metrics": {
+          "source_precision_at_k": null,
+          "source_recall_at_k": null,
+          "section_precision_at_k": null,
+          "section_recall_at_k": null,
+          "factual_correctness": null,
+          "answer_semantic_similarity": null,
+          "faithfulness": null,
+          "context_relevance": null,
+          "context_precision_at_k": null,
+          "context_embedding_similarity": 0.388,
+          "retrieval_latency_sec": 0.0248,
+          "generation_latency_sec": null,
+          "total_latency_sec": 9.1623
+        },
+        "judge_details": null,
+        "judge_error": "Generation failed: Error code: 429 - {'error': {'message': 'Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01kr63vk86evsawttk6h67qg09` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199799, Requested 1406. Please try again in 8m40.559999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing', 'type': 'tokens', 'code': 'rate_limit_exceeded'}}"
+      }
     }
-  }
-]
+  ]
+}

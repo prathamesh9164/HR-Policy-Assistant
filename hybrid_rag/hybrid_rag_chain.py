@@ -63,11 +63,11 @@ prompt = ChatPromptTemplate.from_messages([
 rag_chain = prompt | llm | StrOutputParser()
 
 
-def answer_hr_question(question, retriever=None, top_k=3):
-    """Retrieve context with Hybrid Search and generate an answer using Gemini."""
+def answer_hr_question(question, retriever=None, top_k=3, decompose=False):
+    """Retrieve context with Hybrid Search and generate an answer using Groq."""
 
     if retriever is None:
-        retriever = get_hybrid_retriever(k=top_k)
+        retriever = get_hybrid_retriever(k=top_k, decompose=decompose)
 
     print("\nRetrieving relevant HR policies (Hybrid Search)...")
     retrieved_docs = retriever.invoke(question)[:top_k]
